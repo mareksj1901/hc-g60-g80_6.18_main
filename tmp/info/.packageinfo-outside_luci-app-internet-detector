@@ -1,0 +1,40 @@
+Source-Makefile: package/outside/luci-app-internet-detector/Makefile
+Build-Depends: lua/host luci-base/host LUCI_CSSTIDY:csstidy/host LUCI_SRCDIET:luasrcdiet/host 
+
+Package: luci-app-internet-detector
+Submenu: 3. Applications
+Version: 1.7.3-r3
+Depends: +libc +internet-detector
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-app-internet-detector-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: LuCI support for internet-detector
+Maintainer: OpenWrt LuCI community
+Source: 
+URL: https://github.com/openwrt/luci
+Type: ipkg
+Description: LuCI support for internet-detector
+@@
+
+Package: luci-i18n-internet-detector-ru
+Default: LUCI_LANG_ru||(ALL&&m)
+Version: x
+Depends: +libc luci-app-internet-detector
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-internet-detector-ru-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: luci-app-internet-detector - ru translation
+Maintainer: 
+Source: 
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-internet-detector - Русский (Russian)
+@@
+
+

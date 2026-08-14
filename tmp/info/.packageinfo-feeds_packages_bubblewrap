@@ -1,0 +1,23 @@
+Source-Makefile: package/feeds/packages/bubblewrap/Makefile
+
+Package: bubblewrap
+Version: 0.11.2-r2
+Depends: +libc +libcap
+Conflicts: 
+Menu-Depends: 
+Provides: @bubblewrap-any
+Section: utils
+Category: Utilities
+Repository: packages
+Title: Bubblewrap sandbox
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Source: bubblewrap-0.11.2.tar.xz
+License: LGPL-2.0-or-later
+LicenseFiles: COPYING LICENSE
+CPE-ID: cpe:/a:projectatomic:bubblewrap
+URL: https://github.com/containers/bubblewrap
+Type: ipkg
+Description:  Bubblewrap is a container tool for security sandboxes.
+@@
+
+

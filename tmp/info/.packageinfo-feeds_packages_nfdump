@@ -1,0 +1,23 @@
+Source-Makefile: package/feeds/packages/nfdump/Makefile
+
+Package: nfdump
+Version: 1.7.8-r2
+Depends: +libc +flex +libbsd +libbz2 +USE_MUSL:musl-fts +libatomic +libzstd +liblz4
+Conflicts: 
+Menu-Depends: 
+Provides: @nfdump-any
+Section: net
+Category: Network
+Repository: packages
+Title: nfdump
+Maintainer: W. Michael Petullo <mike@flyn.org>
+Source: nfdump-1.7.8.tar.zst
+License: BSD-3-Clause
+LicenseFiles: COPYING
+CPE-ID: cpe:/a:nfdump_project:nfdump
+URL: https://github.com/phaag/nfdump/
+Type: ipkg
+Description:   NetFlow collecting and processing tools
+@@
+
+

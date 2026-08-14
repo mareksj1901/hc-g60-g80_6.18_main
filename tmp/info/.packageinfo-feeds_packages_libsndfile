@@ -1,0 +1,24 @@
+Source-Makefile: package/feeds/packages/libsndfile/Makefile
+
+Package: libsndfile
+Version: 1.2.2-r4
+Depends: +libc +lame-lib +libmpg123
+Conflicts: 
+Menu-Depends: 
+Provides: @libsndfile-any
+Section: libs
+Category: Libraries
+Repository: packages
+Title: Library for reading/writing audio files
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: libsndfile-1.2.2.tar.xz
+License: LGPL-2.1-or-later
+LicenseFiles: COPYING
+CPE-ID: cpe:/a:libsndfile_project:libsndfile
+URL: https://libsndfile.github.io/libsndfile/
+Type: ipkg
+Description:  libsndfile is a library of C routines for reading and writing files
+ containing sampled audio data.
+@@
+
+

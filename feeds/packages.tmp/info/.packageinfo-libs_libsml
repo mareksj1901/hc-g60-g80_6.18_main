@@ -1,0 +1,25 @@
+Source-Makefile: feeds/packages/libs/libsml/Makefile
+
+Package: libsml
+Version: 1.1.5-r1
+Depends: +libc +libuuid
+Conflicts: 
+Menu-Depends: 
+Provides: @libsml-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: Smart Message Language (SML) library
+Maintainer: Andy Voigt <a.voigt@mailbox.org>
+Source: libsml-1.1.5.tar.gz
+License: GPL-3.0-or-later
+LicenseFiles: LICENSE
+URL: https://volkszaehler.org
+ABI-Version: 1
+Type: ipkg
+Description:  libSML implements the Smart Message Language (SML) protocol specified by
+ VDE's Forum Netztechnik/Netzbetrieb (FNN). It can be used to communicate
+ with SML-based smart meters and related components (EDL/MUC).
+@@
+
+

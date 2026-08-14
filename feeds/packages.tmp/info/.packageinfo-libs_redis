@@ -1,0 +1,91 @@
+Source-Makefile: feeds/packages/libs/redis/Makefile
+
+Package: redis-full
+Submenu: Database
+Version: 8.8.0-r1
+Depends: +libc +redis-utils +redis-cli
+Conflicts: 
+Menu-Depends: 
+Provides: @redis-full-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: All Redis binaries (server,cli and utils)
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: redis-8.8.0.tar.gz
+License: AGPL-3.0-only
+LicenseFiles: LICENSE.txt
+CPE-ID: cpe:/a:redis:redis
+URL: https://redis.io
+Type: ipkg
+Build-Only: 1
+Description:   Redis is an open source, advanced key-value cache and store. Redis 8.x is
+  tri-licensed under RSALv2 / SSPLv1 / AGPL-3.0; this package builds it under
+  AGPL-3.0. It is often referred to as a data structure server since keys can
+  contain strings, hashes, lists, sets, sorted sets, bitmaps and hyperloglogs.
+@@
+
+Package: redis-server
+Submenu: Database
+Version: 8.8.0-r1
+Depends: +libc +libpthread +libatomic
+Conflicts: 
+Menu-Depends: 
+Provides: @redis-server-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: Redis server
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: redis-8.8.0.tar.gz
+License: AGPL-3.0-only
+LicenseFiles: LICENSE.txt
+CPE-ID: cpe:/a:redis:redis
+URL: https://redis.io
+Type: ipkg
+Description: Redis server
+@@
+
+Package: redis-cli
+Submenu: Database
+Version: 8.8.0-r1
+Depends: +libc +libatomic
+Conflicts: 
+Menu-Depends: 
+Provides: @redis-cli-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: Redis cli
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: redis-8.8.0.tar.gz
+License: AGPL-3.0-only
+LicenseFiles: LICENSE.txt
+CPE-ID: cpe:/a:redis:redis
+URL: https://redis.io
+Type: ipkg
+Description: Redis cli
+@@
+
+Package: redis-utils
+Submenu: Database
+Version: 8.8.0-r1
+Depends: +libc +redis-server
+Conflicts: 
+Menu-Depends: 
+Provides: @redis-utils-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: Redis utilities
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: redis-8.8.0.tar.gz
+License: AGPL-3.0-only
+LicenseFiles: LICENSE.txt
+CPE-ID: cpe:/a:redis:redis
+URL: https://redis.io
+Type: ipkg
+Description: Redis utilities
+@@
+
+

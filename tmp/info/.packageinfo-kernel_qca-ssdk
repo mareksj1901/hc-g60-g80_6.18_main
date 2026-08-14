@@ -1,0 +1,19 @@
+Source-Makefile: package/kernel/qca-ssdk/Makefile
+
+Package: kmod-qca-ssdk
+Submenu: Network Devices
+Version: <LINUX_VERSION>.2026.06.04~bb4f3f0b947ebfce51c78a8d39f57c7c758521c9-r1
+Depends: @(TARGET_qualcommax)
+Conflicts: 
+Menu-Depends: 
+Provides: @kmod-qca-ssdk-any
+Section: kernel
+Category: Kernel modules
+Title: Qualcom SSDK switch driver
+Maintainer: 
+Source: qca-ssdk-2026.06.04~bb4f3f0b947ebfce51c78a8d39f57c7c758521c9.tar.zst
+Type: ipkg
+Description: Qualcom SSDK switch driver
+@@
+
+

@@ -1,0 +1,55 @@
+Source-Makefile: package/system/uci/Makefile
+
+Package: libuci
+Version: 2025.12.02~66127cd76c5d0bd46d5a90302cc6110f53a4e2f8-r1
+Depends: +libc +libubox
+Conflicts: 
+Menu-Depends: 
+Provides: @libuci-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: C library for the Unified Configuration Interface (UCI)
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: uci-2025.12.02~66127cd76c5d0bd46d5a90302cc6110f53a4e2f8.tar.zst
+License: LGPL-2.1
+ABI-Version: 20250120
+Type: ipkg
+Description: C library for the Unified Configuration Interface (UCI)
+@@
+
+Package: libuci-lua
+Version: 2025.12.02~66127cd76c5d0bd46d5a90302cc6110f53a4e2f8-r1
+Depends: +libc +libuci +liblua
+Conflicts: 
+Menu-Depends: 
+Provides: @libuci-lua-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: Lua plugin for UCI
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: uci-2025.12.02~66127cd76c5d0bd46d5a90302cc6110f53a4e2f8.tar.zst
+License: LGPL-2.1
+Type: ipkg
+Description: Lua plugin for UCI
+@@
+
+Package: uci
+Version: 2025.12.02~66127cd76c5d0bd46d5a90302cc6110f53a4e2f8-r1
+Depends: +libc +libuci
+Conflicts: 
+Menu-Depends: 
+Provides: @uci-any
+Section: base
+Category: Base system
+Repository: base
+Title: Utility for the Unified Configuration Interface (UCI)
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: uci-2025.12.02~66127cd76c5d0bd46d5a90302cc6110f53a4e2f8.tar.zst
+License: LGPL-2.1
+Type: ipkg
+Description: Utility for the Unified Configuration Interface (UCI)
+@@
+
+

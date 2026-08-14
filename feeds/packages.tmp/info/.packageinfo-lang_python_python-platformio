@@ -1,0 +1,55 @@
+Source-Makefile: feeds/packages/lang/python/python-platformio/Makefile
+Build-Depends: python-setuptools/host
+Build-Depends/host: python-ajsonrpc/host python3-bottle/host python-build/host python-click/host python-installer/host python-marshmallow/host python-pyelftools/host python-pyserial/host python-requests/host python-semantic-version/host python-setuptools/host python-starlette/host python-tabulate/host python-uvicorn/host python-wsproto/host
+Build-Types: host
+
+Package: python3-platformio
+Submenu: Python
+Version: 6.1.19-r2
+Depends: +libc +python3-ajsonrpc +python3-asyncio +python3-bottle +python3-click +python3-colorama +python3-ctypes +python3-light +python3-logging +python3-marshmallow +python3-multiprocessing +python3-openssl +python3-pyelftools +python3-pyserial +python3-requests +python3-semantic-version +python3-starlette +python3-tabulate +python3-urllib +python3-uuid +python3-uvicorn +python3-wsproto +python3-xml
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-platformio-any
+Section: lang
+Category: Languages
+Repository: base
+Title: PlatformIO
+Maintainer: Austin Lane <vidplace7@gmail.com>, Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: platformio-6.1.19.tar.gz
+License: Apache-2.0
+LicenseFiles: LICENSE
+URL: https://github.com/platformio/platformio-core
+Type: ipkg
+Description:   PlatformIO is a cross-platform, cross-architecture, multiple framework,
+  professional tool for embedded systems engineers and for software
+  developers who write applications for embedded products.
+@@
+
+Package: python3-platformio-src
+Submenu: Python
+Version: 6.1.19-r2
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-platformio-src-any
+Section: lang
+Category: Languages
+Repository: base
+Title: PlatformIO (sources)
+Maintainer: Austin Lane <vidplace7@gmail.com>, Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: platformio-6.1.19.tar.gz
+License: Apache-2.0
+LicenseFiles: LICENSE
+URL: https://github.com/platformio/platformio-core
+Type: ipkg
+Description:       PlatformIO is a cross-platform, cross-architecture, multiple framework,
+  professional tool for embedded systems engineers and for software
+  developers who write applications for embedded products.
+
+    This package contains the Python source files for python3-platformio.
+@@
+Config:
+    depends on PACKAGE_python3-platformio
+@@
+
+

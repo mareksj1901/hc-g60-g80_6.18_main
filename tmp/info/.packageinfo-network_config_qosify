@@ -1,0 +1,20 @@
+Source-Makefile: package/network/config/qosify/Makefile
+Build-Depends: bpf-headers
+
+Package: qosify
+Version: 2026.06.22~beeb87ec1f16aaf5d99ff8060c2455971d9d400e-r1
+Depends: +libc +libbpf +libubox +libubus +libnl-tiny +kmod-sched-cake +kmod-sched-bpf +kmod-ifb +tc @HAS_BPF_TOOLCHAIN +@NEED_BPF_TOOLCHAIN
+Conflicts: 
+Menu-Depends: 
+Provides: @qosify-any
+Section: utils
+Category: Base system
+Title: A simple QoS solution based eBPF + CAKE
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: qosify-2026.06.22~beeb87ec1f16aaf5d99ff8060c2455971d9d400e.tar.zst
+License: GPL-2.0
+Type: ipkg
+Description: A simple QoS solution based eBPF + CAKE
+@@
+
+

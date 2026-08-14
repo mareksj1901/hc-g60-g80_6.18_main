@@ -1,0 +1,42 @@
+Source-Makefile: package/outside/luci-app-modem/Makefile
+Build-Depends: lua/host luci-base/host LUCI_CSSTIDY:csstidy/host LUCI_SRCDIET:luasrcdiet/host 
+
+Package: luci-app-modem
+Submenu: 3. Applications
+Version: 1.4.4-r2
+Depends: +libc +luci-compat +kmod-usb3 +kmod-usb-serial-option +kmod-usb-serial +kmod-usb-serial-qualcomm +kmod-usb-net +kmod-usb-acm +kmod-usb-net-cdc-ether +kmod-usb-net-qmi-wwan +kmod-usb-net-cdc-mbim +kmod-usb-net-rndis +kmod-usb-net-cdc-ncm +kmod-usb-net-huawei-cdc-ncm +usbutils +pciutils +quectel-cm +sms-tool +ndisc6 +rdisc6 +bc +jq +luci-lua-runtime
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-app-modem-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: LuCI support for Modem
+Maintainer: OpenWrt LuCI community
+Source: 
+License: GPLv3
+URL: https://github.com/openwrt/luci
+Type: ipkg
+Description: LuCI support for Modem
+@@
+
+Package: luci-i18n-modem-zh-cn
+Default: LUCI_LANG_zh_Hans||(ALL&&m)
+Version: x
+Depends: +libc luci-app-modem
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-modem-zh-cn-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: luci-app-modem - zh-cn translation
+Maintainer: 
+Source: 
+License: GPLv3
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-modem - 简体中文 (Simplified Chinese)
+@@
+
+

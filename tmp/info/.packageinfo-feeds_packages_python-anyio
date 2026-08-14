@@ -1,0 +1,53 @@
+Source-Makefile: package/feeds/packages/python-anyio/Makefile
+Build-Depends: python-setuptools-scm/host
+Build-Depends/host: python-idna/host python-setuptools-scm/host
+Build-Types: host
+
+Package: python3-anyio
+Submenu: Python
+Version: 4.14.2-r1
+Depends: +libc +python3-asyncio +python3-idna +python3-light +python3-logging +python3-openssl +python3-urllib
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-anyio-any
+Section: lang
+Category: Languages
+Repository: packages
+Title: Anyio
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: anyio-4.14.2.tar.gz
+License: MIT
+LicenseFiles: LICENSE
+URL: https://github.com/agronholm/anyio
+Type: ipkg
+Description:   High-level concurrency and networking framework on top of asyncio or
+  Trio.
+@@
+
+Package: python3-anyio-src
+Submenu: Python
+Version: 4.14.2-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-anyio-src-any
+Section: lang
+Category: Languages
+Repository: packages
+Title: Anyio (sources)
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: anyio-4.14.2.tar.gz
+License: MIT
+LicenseFiles: LICENSE
+URL: https://github.com/agronholm/anyio
+Type: ipkg
+Description:       High-level concurrency and networking framework on top of asyncio or
+  Trio.
+
+    This package contains the Python source files for python3-anyio.
+@@
+Config:
+    depends on PACKAGE_python3-anyio
+@@
+
+

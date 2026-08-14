@@ -1,0 +1,48 @@
+Source-Makefile: feeds/packages/net/trafficshaper/Makefile
+
+Package: trafficshaper
+Version: 1.0.0-r5
+Depends: +libc +tc +kmod-sched-core +kmod-sched-connmark +kmod-ifb +kmod-sched-cake +nftables
+Conflicts: 
+Menu-Depends: 
+Provides: @trafficshaper-any trafficshaper
+Build-Variant: nftables
+Default-Variant: nftables
+Section: net
+Category: Network
+Repository: base
+Title: WAN traffic shaper based on LAN addresses (nftables)
+Maintainer: Luiz Angelo Daros de Luca <luizluca@gmail.com>
+Source: 
+License: GPL-2.0-or-later
+Type: ipkg
+Description:   Setup QoS rules to limit (or reserve) traffic used by classes of clients.
+  Uplink and downlink can be controlled (or not controlled) independently.
+  Client classes are defined by its network addresses (IPv4 or IPv6). Each
+  client class can define absolute or relative (to wan) bandwidth, and also
+  the use (or not) of spare wan bandwidth when available.
+@@
+
+Package: trafficshaper-iptables
+Version: 1.0.0-r5
+Depends: +libc +tc +kmod-sched-core +kmod-sched-connmark +kmod-ifb +kmod-sched-cake +iptables +IPV6:ip6tables +iptables-mod-conntrack-extra
+Conflicts: trafficshaper
+Menu-Depends: 
+Provides: @trafficshaper-iptables-any trafficshaper
+Build-Variant: iptables
+Section: net
+Category: Network
+Repository: base
+Title: WAN traffic shaper based on LAN addresses (iptables)
+Maintainer: Luiz Angelo Daros de Luca <luizluca@gmail.com>
+Source: 
+License: GPL-2.0-or-later
+Type: ipkg
+Description:     Setup QoS rules to limit (or reserve) traffic used by classes of clients.
+  Uplink and downlink can be controlled (or not controlled) independently.
+  Client classes are defined by its network addresses (IPv4 or IPv6). Each
+  client class can define absolute or relative (to wan) bandwidth, and also
+  the use (or not) of spare wan bandwidth when available.
+@@
+
+

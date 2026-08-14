@@ -1,0 +1,67 @@
+Source-Makefile: package/boot/uboot-tools/Makefile
+Build-Depends: fstools
+
+Package: dumpimage
+Submenu: Boot Loaders
+Version: 2026.04-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @dumpimage-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: dumpimage lists and extracts data from U-Boot images.
+Maintainer: 
+Source: u-boot-2026.04.tar.bz2
+License: GPL-2.0 GPL-2.0+
+LicenseFiles: Licenses/README
+URL: https://docs.u-boot.org/en/latest/
+Type: ipkg
+Description: 	dumpimage lists and extracts data from U-Boot images.
+	If -l is specified, dumpimage lists the components in
+	image.Otherwise, dumpimage extracts the component at
+	position to outfile.
+@@
+
+Package: fit-check-sign
+Submenu: Boot Loaders
+Version: 2026.04-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @fit-check-sign-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: verify uImage.FIT
+Maintainer: 
+Source: u-boot-2026.04.tar.bz2
+License: GPL-2.0 GPL-2.0+
+LicenseFiles: Licenses/README
+URL: https://docs.u-boot.org/en/latest/
+Type: ipkg
+Description: 	fit_check_sign validates uImage.FIT hashes and signatures
+@@
+
+Package: uboot-envtools
+Submenu: Boot Loaders
+Version: 2026.04-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @uboot-envtools-any
+Section: utils
+Category: Utilities
+Title: read/modify U-Boot bootloader environment
+Maintainer: 
+Source: u-boot-2026.04.tar.bz2
+License: GPL-2.0 GPL-2.0+
+LicenseFiles: Licenses/README
+URL: https://docs.u-boot.org/en/latest/
+Type: ipkg
+Description: 	This package includes tools to read and modify U-Boot
+	bootloader environment.
+@@
+
+

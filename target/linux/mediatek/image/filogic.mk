@@ -24,24 +24,8 @@ define Build/simplefit
 	rm $@.tmp
 endef
 
-define Build/append-openwrt-one-eeprom
+define Build/append-maxis-hcg80-eeprom
 	dd if=$(STAGING_DIR_IMAGE)/mt7981_eeprom_mt7976_dbdc.bin >> $@
-endef
-
-define Build/mstc-header
-  $(eval version=$(word 1,$(1)))
-  $(eval magic=$(word 2,$(1)))
-  gzip -c $@ | tail -c8 > $@.crclen
-  ( \
-    printf "$(magic)"; \
-    tail -c+5 $@.crclen; head -c4 $@.crclen; \
-    dd if=/dev/zero bs=4 count=2; \
-    printf "$(version)" | dd bs=56 count=1 conv=sync 2>/dev/null; \
-    dd if=/dev/zero bs=$$((0x20000 - 0x84)) count=1 conv=sync 2>/dev/null | \
-      tr "\0" "\377"; \
-    cat $@; \
-  ) > $@.new
-  mv $@.new $@
 endef
 
 define Device/mt7981_maxis-hcg80
@@ -52,7 +36,7 @@ define Device/mt7981_maxis-hcg80
   DEVICE_DTS_DIR := ../dts
   DEVICE_DTC_FLAGS := --pad 4096
   DEVICE_DTS_LOADADDR := 0x43f00000
-  DEVICE_PACKAGES := $(MAXIS_COMMON_PACKAGES)
+  DEVICE_PACKAGES := kmod-mt7915e kmod-mt7981-firmware mt7981-wo-firmware kmod-usb3 kmod-usb-net-qmi-wwan kmod-usb-net-cdc-mbim kmod-usb-serial-option
   KERNEL_LOADADDR := 0x44000000
   KERNEL := kernel-bin | gzip
   KERNEL_INITRAMFS := kernel-bin | lzma | \
@@ -71,3 +55,20 @@ define Device/mt7981_maxis-hcg80
 endef
 TARGET_DEVICES += mt7981_maxis-hcg80
 
+define Device/huastlink_hc-g80
+  DEVICE_VENDOR := HUASTLINK
+  DEVICE_MODEL := HC-G80
+  SUPPORTED_DEVICES += huastlink,hc-g80
+  DEVICE_DTS := mt7981b-huastlink-hc-g80
+  DEVICE_DTS_DIR := ../dts
+  DEVICE_PACKAGES := kmod-mt7915e kmod-mt7981-firmware mt7981-wo-firmware kmod-usb3 kmod-usb-net-qmi-wwan kmod-usb-net-cdc-mbim kmod-usb-serial-option
+  KERNEL_IN_UBI := 1
+  UBINIZE_OPTS := -E 5
+  BLOCKSIZE := 128k
+  PAGESIZE := 2048
+  IMAGE_SIZE := 65536k
+  IMAGES += factory.bin
+  IMAGE/factory.bin := append-ubi | check-size $$(IMAGE_SIZE)
+  IMAGE/sysupgrade.bin := sysupgrade-tar | append-metadata
+endef
+TARGET_DEVICES += huastlink_hc-g80

@@ -1,0 +1,21 @@
+Source-Makefile: package/firmware/firmware-imx/Makefile
+
+Package: firmware-imx
+Version: 8.28-994fa14-r1
+Depends: +libc @TARGET_imx_cortexa53
+Conflicts: 
+Menu-Depends: 
+Provides: @firmware-imx-any
+Section: firmware
+Category: Firmware
+Repository: base
+Title: NXP firmware for i.MX SoC
+Maintainer: 
+Source: firmware-imx-8.28-994fa14.bin
+License: LA_OPT_NXP_Software_License
+LicenseFiles: COPYING
+Type: ipkg
+Description: NXP firmware for i.MX SoC
+@@
+
+

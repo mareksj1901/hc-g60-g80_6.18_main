@@ -1,0 +1,26 @@
+Source-Makefile: package/feeds/packages/wifi-chipset-detect/Makefile
+
+Package: wifi-chipset-detect
+Submenu: Wireless
+Version: 1.0.0-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @wifi-chipset-detect-any
+Section: net
+Category: Network
+Repository: packages
+Title: Wireless Chipset Detection Utility
+Maintainer: Rob White <rob@blue-wave.net>
+Source: wifi-chipset-detect-1.0.0.tar.gz
+License: GPL-2.0-only
+LicenseFiles: LICENSE
+URL: https://github.com/opennds/wifi-chipset-detect
+Type: ipkg
+Description:   Detects WiFi chipset + driver capabilities.
+  It is based on the detection code found in the apmond daemon
+  incorporated into the OpenNDS and Mesh11sd packages.
+  The output is json formatted.
+@@
+
+

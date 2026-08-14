@@ -1,0 +1,20 @@
+Source-Makefile: package/utils/yafut/Makefile
+
+Package: yafut
+Version: 2025.02.18~e342c93981dc255bba58c17925b5c8983d7dacf8-r1
+Depends: +libc @NAND_SUPPORT
+Conflicts: 
+Menu-Depends: 
+Provides: @yafut-any
+Section: utils
+Category: Utilities
+Title: Yet Another File UTility
+Maintainer: 
+Source: yafut-2025.02.18~e342c93981dc255bba58c17925b5c8983d7dacf8.tar.zst
+License: GPL-2.0
+LicenseFiles: LICENSE
+Type: ipkg
+Description:   A program for copying files from/to Yaffs file systems from userspace.
+@@
+
+

@@ -1,0 +1,27 @@
+Source-Makefile: package/libs/gettext-full/Makefile
+Build-Depends: gettext-full/host libunistring libxml2
+Build-Depends/host: gnulib-l10n/host gperf/host libiconv-full/host libunistring/host libxml2/host
+Build-Types: host
+
+Package: libintl-full
+Version: 0.24.1-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @libintl-full-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: GNU Internationalization library
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Source: gettext-0.24.1.tar.xz
+License: LGPL-2.1-or-later
+LicenseFiles: gettext-runtime/intl/COPYING.LIB
+CPE-ID: cpe:/a:gnu:gettext
+URL: https://www.gnu.org/software/gettext/
+ABI-Version: 8
+Type: ipkg
+Description: GNU Internationalization library
+@@
+
+

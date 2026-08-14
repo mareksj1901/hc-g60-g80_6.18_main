@@ -1,0 +1,21 @@
+Source-Makefile: package/utils/jsonfilter/Makefile
+
+Package: jsonfilter
+Version: 2026.03.16~b9034210bd331749673416c6bf389cccd4e23610-r1
+Depends: +libc +libubox +libjson-c
+Conflicts: 
+Menu-Depends: 
+Provides: @jsonfilter-any
+Section: base
+Category: Base system
+Repository: base
+Title: OpenWrt JSON filter utility
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Source: jsonfilter-2026.03.16~b9034210bd331749673416c6bf389cccd4e23610.tar.zst
+License: ISC
+URL: https://git.openwrt.org/project/jsonpath.git
+Type: ipkg
+Description: OpenWrt JSON filter utility
+@@
+
+

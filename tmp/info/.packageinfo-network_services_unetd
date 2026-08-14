@@ -1,0 +1,64 @@
+Source-Makefile: package/network/services/unetd/Makefile
+Build-Depends: HAS_BPF_TOOLCHAIN:bpf-headers
+
+Package: unetd
+Version: 2026.05.22~090abf9a55211cc076d22d2a9d3699ee1374850c-r2
+Depends: +libc +libubox +libubus +libudebug +libblobmsg-json +libnl-tiny +kmod-wireguard +UNETD_VXLAN_SUPPORT:libbpf
+Conflicts: 
+Menu-Depends: 
+Provides: @unetd-any
+Section: net
+Category: Network
+Repository: base
+Title: WireGuard based VPN connection manager for OpenWrt
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: unetd-2026.05.22~090abf9a55211cc076d22d2a9d3699ee1374850c.tar.zst
+License: GPL-2.0
+Type: ipkg
+Description: WireGuard based VPN connection manager for OpenWrt
+@@
+Config:
+	config UNETD_VXLAN_SUPPORT
+		bool "VXLAN support"
+		depends on PACKAGE_unetd
+		depends on HAS_BPF_TOOLCHAIN
+		select NEED_BPF_TOOLCHAIN
+		default y
+
+@@
+
+Package: unet-dht
+Version: 2026.05.22~090abf9a55211cc076d22d2a9d3699ee1374850c-r2
+Depends: +libc unetd
+Conflicts: 
+Menu-Depends: 
+Provides: @unet-dht-any
+Section: net
+Category: Network
+Repository: base
+Title: unetd DHT discovery support
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: unetd-2026.05.22~090abf9a55211cc076d22d2a9d3699ee1374850c.tar.zst
+License: GPL-2.0
+Type: ipkg
+Description: unetd DHT discovery support
+@@
+
+Package: unet-cli
+Version: 2026.05.22~090abf9a55211cc076d22d2a9d3699ee1374850c-r2
+Depends: +libc +unetd +ucode +ucode-mod-fs
+Conflicts: 
+Menu-Depends: 
+Provides: @unet-cli-any
+Section: net
+Category: Network
+Repository: base
+Title: unetd administration command line utility
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: unetd-2026.05.22~090abf9a55211cc076d22d2a9d3699ee1374850c.tar.zst
+License: GPL-2.0
+Type: ipkg
+Description: unetd administration command line utility
+@@
+
+

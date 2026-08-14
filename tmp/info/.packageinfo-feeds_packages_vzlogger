@@ -1,0 +1,24 @@
+Source-Makefile: package/feeds/packages/vzlogger/Makefile
+
+Package: vzlogger
+Version: 0.8.9-r1
+Depends: +libc +libcurl +libgcrypt +libgnutls +libjson-c +libmicrohttpd-no-ssl +libmosquitto-ssl +libsasl2 +libsml +libstdcpp +libunistring
+Conflicts: 
+Menu-Depends: 
+Provides: @vzlogger-any
+Section: utils
+Category: Utilities
+Repository: packages
+Title: Data logger for smart meters (SML) with MQTT support
+Maintainer: Andy Voigt <a.voigt@mailbox.org>
+Source: vzlogger-0.8.9.tar.gz
+License: GPL-3.0-or-later
+LicenseFiles: COPYING
+URL: https://volkszaehler.org/
+Type: ipkg
+Description:   vzlogger is a tool to read values from sensors and smartmeters. It is
+  used to collect data which can be forwarded to the volkszaehler.org
+  Middleware or to an MQTT broker.
+@@
+
+

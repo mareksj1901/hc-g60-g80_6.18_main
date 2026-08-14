@@ -1,0 +1,71 @@
+Source-Makefile: feeds/packages/libs/valkey/Makefile
+
+Package: valkey-server
+Submenu: Database
+Version: 9.1.0-r1
+Depends: +libc +libatomic
+Conflicts: 
+Menu-Depends: 
+Provides: @valkey-server-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: Valkey in-memory key-value data store (server)
+Maintainer: Matthew Cather <mattbob4@gmail.com>
+Source: valkey-9.1.0.tar.gz
+License: BSD-3-Clause
+LicenseFiles: COPYING
+CPE-ID: cpe:/a:lfprojects:valkey
+URL: https://valkey.io/
+Type: ipkg
+Description:   Valkey is an open source (BSD) high-performance key/value datastore
+  that supports a variety of workloads such as caching, message queues,
+  and can act as a primary database. This package contains the Valkey server.
+@@
+
+Package: valkey-cli
+Submenu: Database
+Version: 9.1.0-r1
+Depends: +libc +libatomic
+Conflicts: 
+Menu-Depends: 
+Provides: @valkey-cli-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: Valkey in-memory key-value data store (CLI client)
+Maintainer: Matthew Cather <mattbob4@gmail.com>
+Source: valkey-9.1.0.tar.gz
+License: BSD-3-Clause
+LicenseFiles: COPYING
+CPE-ID: cpe:/a:lfprojects:valkey
+URL: https://valkey.io/
+Type: ipkg
+Description:   Valkey is an open source (BSD) high-performance key/value datastore.
+  This package contains the Valkey CLI client.
+@@
+
+Package: valkey-utils
+Submenu: Database
+Version: 9.1.0-r1
+Depends: +libc +valkey-server
+Conflicts: 
+Menu-Depends: 
+Provides: @valkey-utils-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: Valkey in-memory key-value data store (utilities)
+Maintainer: Matthew Cather <mattbob4@gmail.com>
+Source: valkey-9.1.0.tar.gz
+License: BSD-3-Clause
+LicenseFiles: COPYING
+CPE-ID: cpe:/a:lfprojects:valkey
+URL: https://valkey.io/
+Type: ipkg
+Description:   Valkey is an open source (BSD) high-performance key/value datastore.
+  This package contains Valkey utilities (valkey-benchmark, valkey-check-aof,
+  valkey-check-rdb).
+@@
+
+

@@ -1,0 +1,106 @@
+Source-Makefile: package/feeds/packages/libteam/Makefile
+
+Package: libteam
+Version: 1.32-r1
+Depends: +libc +kmod-team +libnl-cli +kmod-team-mode-activebackup +kmod-team-mode-broadcast +kmod-team-mode-loadbalance +kmod-team-mode-random +kmod-team-mode-roundrobin
+Conflicts: 
+Menu-Depends: 
+Provides: @libteam-any
+Section: libs
+Category: Libraries
+Repository: packages
+Title: Team common library
+Maintainer: Qingfang Deng <dqfext@gmail.com>
+Source: libteam-1.32.tar.gz
+License: LGPL-2.1-only
+LicenseFiles: COPYING
+URL: https://github.com/jpirko/libteam
+ABI-Version: 5
+Type: ipkg
+Description:   Libteam lib is a userspace wrapper of Team Netlink communication.
+@@
+
+Package: libteamdctl
+Version: 1.32-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @libteamdctl-any
+Section: libs
+Category: Libraries
+Repository: packages
+Title: Team daemon control library
+Maintainer: Qingfang Deng <dqfext@gmail.com>
+Source: libteam-1.32.tar.gz
+License: LGPL-2.1-only
+LicenseFiles: COPYING
+URL: https://github.com/jpirko/libteam
+ABI-Version: 0
+Type: ipkg
+Description:   Common library for teamdctl.
+@@
+
+Package: teamd
+Version: 1.32-r1
+Depends: +libc +libteam +libdaemon +jansson
+Conflicts: 
+Menu-Depends: 
+Provides: @teamd-any
+Section: net
+Category: Network
+Repository: packages
+Title: Team daemon
+Maintainer: Qingfang Deng <dqfext@gmail.com>
+Source: libteam-1.32.tar.gz
+License: LGPL-2.1-only
+LicenseFiles: COPYING
+URL: https://github.com/jpirko/libteam
+Type: ipkg
+Description:   teamd is a daemon to control a given team network device, during runtime,
+  as a puppeteer controls a puppet. It uses libteam to communicate with the
+  kernel team device instance via Netlink sockets. The behaviour depends on
+  the selected runner and its configuration.
+@@
+
+Package: teamdctl
+Version: 1.32-r1
+Depends: +libc +teamd +libteamdctl
+Conflicts: 
+Menu-Depends: 
+Provides: @teamdctl-any
+Section: net
+Category: Network
+Repository: packages
+Title: Team daemon control tool
+Maintainer: Qingfang Deng <dqfext@gmail.com>
+Source: libteam-1.32.tar.gz
+License: LGPL-2.1-only
+LicenseFiles: COPYING
+URL: https://github.com/jpirko/libteam
+Type: ipkg
+Description:   teamdctl is a tool that allows a user to interact with a running teamd instance.
+@@
+
+Package: teamnl
+Version: 1.32-r1
+Depends: +libc +libteam
+Conflicts: 
+Menu-Depends: 
+Provides: @teamnl-any
+Section: net
+Category: Network
+Repository: packages
+Title: Team Netlink interface tool
+Maintainer: Qingfang Deng <dqfext@gmail.com>
+Source: libteam-1.32.tar.gz
+License: LGPL-2.1-only
+LicenseFiles: COPYING
+URL: https://github.com/jpirko/libteam
+Type: ipkg
+Description:   teamnl is a tool enabling interaction with a team device via the team driver
+  Netlink interface. This tools serves mainly for debugging purposes. Note that
+  it makes no sense to use this tool to change options on team device controlled
+  by a teamd instance.
+@@
+
+

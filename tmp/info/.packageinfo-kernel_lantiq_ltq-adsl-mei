@@ -1,0 +1,54 @@
+Source-Makefile: package/kernel/lantiq/ltq-adsl-mei/Makefile
+
+Package: kmod-ltq-adsl-danube-mei
+Submenu: Network Devices
+Version: <LINUX_VERSION>-r1
+Depends: @(TARGET_lantiq_xway||TARGET_lantiq_xway_legacy)
+Conflicts: 
+Menu-Depends: 
+Provides: @kmod-ltq-adsl-danube-mei-any
+Build-Variant: danube
+Section: sys
+Category: Kernel modules
+Title: mei driver for danube
+Maintainer: John Crispin <john@phrozen.org>
+Source: 
+Type: ipkg
+Description: mei driver for danube
+@@
+
+Package: kmod-ltq-adsl-ase-mei
+Submenu: Network Devices
+Version: <LINUX_VERSION>-r1
+Depends: @TARGET_lantiq_ase
+Conflicts: 
+Menu-Depends: 
+Provides: @kmod-ltq-adsl-ase-mei-any
+Build-Variant: ase
+Section: sys
+Category: Kernel modules
+Title: mei driver for ase
+Maintainer: John Crispin <john@phrozen.org>
+Source: 
+Type: ipkg
+Description: mei driver for ase
+@@
+
+Package: kmod-ltq-adsl-ar9-mei
+Submenu: Network Devices
+Version: <LINUX_VERSION>-r1
+Depends: @TARGET_lantiq_xway
+Conflicts: 
+Menu-Depends: 
+Provides: @kmod-ltq-adsl-ar9-mei-any
+Build-Variant: ar9
+Section: sys
+Category: Kernel modules
+Title: mei driver for ar9
+Maintainer: John Crispin <john@phrozen.org>
+Source: 
+Type: ipkg
+Description: mei driver for ar9
+@@
+
+

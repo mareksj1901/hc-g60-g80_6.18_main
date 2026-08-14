@@ -1,0 +1,44 @@
+Source-Makefile: package/network/utils/iw/Makefile
+
+Package: iw
+Version: 6.17-r1
+Depends: +libc +libnl-tiny
+Conflicts: 
+Menu-Depends: 
+Provides: @iw-any
+Build-Variant: tiny
+Default-Variant: tiny
+Section: net
+Category: Network
+Repository: base
+Title: cfg80211 interface configuration utility
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: iw-6.17.tar.xz
+License: GPL-2.0
+CPE-ID: cpe:/a:kernel:iw
+URL: https://wireless.kernel.org/en/latest/en/users/documentation/iw.html
+Type: ipkg
+Description: cfg80211 interface configuration utility
+@@
+
+Package: iw-full
+Version: 6.17-r1
+Depends: +libc +libnl-tiny
+Conflicts: 
+Menu-Depends: 
+Provides: @iw-full-any iw
+Build-Variant: full
+Section: net
+Category: Network
+Repository: base
+Title: cfg80211 interface configuration utility (full version)
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: iw-6.17.tar.xz
+License: GPL-2.0
+CPE-ID: cpe:/a:kernel:iw
+URL: https://wireless.kernel.org/en/latest/en/users/documentation/iw.html
+Type: ipkg
+Description: cfg80211 interface configuration utility (full version)
+@@
+
+

@@ -1,0 +1,21 @@
+Source-Makefile: package/system/openwrt-keyring/Makefile
+
+Package: openwrt-keyring
+Version: 2025.12.10~f0670054fd3aa9616bcd8d0d0357a1a15c65b758-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @openwrt-keyring-any lede-keyring
+Section: base
+Category: Base system
+Repository: base
+Title: OpenWrt Developer Keyring
+Maintainer: John Crispin <john@phrozen.org>
+Source: openwrt-keyring-2025.12.10~f0670054fd3aa9616bcd8d0d0357a1a15c65b758.tar.zst
+License: GPL-2.0
+URL: https://openwrt.org/docs/guide-user/security/signatures
+Type: ipkg
+Description:   The keyring of with the developer using and gpg public keys.
+@@
+
+

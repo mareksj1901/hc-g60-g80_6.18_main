@@ -1,0 +1,270 @@
+Source-Makefile: package/feeds/luci/luci-app-qosify/Makefile
+Build-Depends: lua/host luci-base/host LUCI_CSSTIDY:csstidy/host LUCI_SRCDIET:luasrcdiet/host 
+
+Package: luci-app-qosify
+Submenu: 3. Applications
+Version: x
+Depends: +libc +qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-app-qosify-any luci-app-qos
+Section: luci
+Category: LuCI
+Repository: luci
+Title: LuCI interface for qosify
+Maintainer: OpenWrt LuCI community
+Source: 
+License: MIT
+URL: https://github.com/openwrt/luci
+Type: ipkg
+Description:    Web UI for the qosify CAKE/eBPF traffic shaping daemon
+@@
+
+Package: luci-i18n-qosify-cs
+Default: LUCI_LANG_cs||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-cs-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - cs translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Čeština (Czech)
+@@
+
+Package: luci-i18n-qosify-de
+Default: LUCI_LANG_de||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-de-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - de translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Deutsch (German)
+@@
+
+Package: luci-i18n-qosify-es
+Default: LUCI_LANG_es||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-es-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - es translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Español (Spanish)
+@@
+
+Package: luci-i18n-qosify-ga
+Default: LUCI_LANG_ga||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-ga-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - ga translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Gaeilge (Irish)
+@@
+
+Package: luci-i18n-qosify-ko
+Default: LUCI_LANG_ko||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-ko-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - ko translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - 한국어 (Korean)
+@@
+
+Package: luci-i18n-qosify-lo
+Default: LUCI_LANG_lo||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-lo-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - lo translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - ພາສາລາວ (Lao)
+@@
+
+Package: luci-i18n-qosify-lt
+Default: LUCI_LANG_lt||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-lt-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - lt translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Lietuvių (Lithuanian)
+@@
+
+Package: luci-i18n-qosify-pl
+Default: LUCI_LANG_pl||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-pl-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - pl translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Polski (Polish)
+@@
+
+Package: luci-i18n-qosify-pt
+Default: LUCI_LANG_pt||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-pt-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - pt translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Português (Portuguese)
+@@
+
+Package: luci-i18n-qosify-ru
+Default: LUCI_LANG_ru||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-ru-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - ru translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Русский (Russian)
+@@
+
+Package: luci-i18n-qosify-ta
+Default: LUCI_LANG_ta||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-ta-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - ta translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Tamil (Tamil)
+@@
+
+Package: luci-i18n-qosify-tr
+Default: LUCI_LANG_tr||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-tr-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - tr translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Türkçe (Turkish)
+@@
+
+Package: luci-i18n-qosify-uk
+Default: LUCI_LANG_uk||(ALL&&m)
+Version: x
+Depends: +libc luci-app-qosify
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-qosify-uk-any
+Section: luci
+Category: LuCI
+Repository: luci
+Title: luci-app-qosify - uk translation
+Maintainer: Ash Clarke <clarkeaj@hotmail.co.uk>
+Source: 
+License: MIT
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-qosify - Українська (Ukrainian)
+@@
+
+

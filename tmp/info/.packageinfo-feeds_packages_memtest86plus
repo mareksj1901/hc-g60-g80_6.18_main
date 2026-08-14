@@ -1,0 +1,56 @@
+Source-Makefile: package/feeds/packages/memtest86plus/Makefile
+
+Package: memtest86plus
+Version: 8.10-r1
+Depends: +libc @(TARGET_x86||TARGET_x86_64) +grub2
+Conflicts: 
+Menu-Depends: 
+Provides: @memtest86plus-any
+Section: admin
+Category: Administration
+Repository: packages
+Title: Advanced memory diagnostic tool (legacy BIOS version)
+Maintainer: John Audia <therealgraysky@proton.me>
+Source: memtest86plus-8.10.tar.gz
+License: GPL-2.0-only
+LicenseFiles: LICENSE
+URL: https://www.memtest.org
+Type: ipkg
+Description:   Memtest86+ is a free, open-source, stand-alone memory tester for x86
+  architecture computers. It provides a much more thorough memory check
+  than that provided by BIOS memory tests. It is also able to access
+  almost all the computer's memory, not being restricted by the memory
+  used by the operating system. It should work on most x86 CPUs
+  (Pentium class or later 32-bit).
+
+  This package adds approx 153 kB to the kernel partition.
+@@
+
+Package: memtest86plus-efi
+Version: 8.10-r1
+Depends: +libc @(TARGET_x86_64||TARGET_loongarch64) +grub2-efi
+Conflicts: 
+Menu-Depends: 
+Provides: @memtest86plus-efi-any
+Section: admin
+Category: Administration
+Repository: packages
+Title: Advanced memory diagnostic tool (EFI version)
+Maintainer: John Audia <therealgraysky@proton.me>
+Source: memtest86plus-8.10.tar.gz
+License: GPL-2.0-only
+LicenseFiles: LICENSE
+URL: https://www.memtest.org
+Type: ipkg
+Description:   Memtest86+ is a free, open-source, stand-alone memory tester for x86-64
+  and LoongArch64 architecture computers. It provides a much more thorough
+  memory check than that provided by BIOS memory tests. It is also able to
+  access almost all the computer's memory, not being restricted by the memory
+  used by the operating system and not depending on any underlying software
+  like UEFI libraries. It should work on most x86-64 CPUs and most LoongArch64
+  CPUs (Loongson 3 and Loongson 2 family).
+
+  This package adds approx 154 kB to the kernel partition.
+@@
+
+

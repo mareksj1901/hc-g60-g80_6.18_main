@@ -1,0 +1,93 @@
+Source-Makefile: feeds/packages/net/ripe-atlas/Makefile
+
+Package: ripe-atlas-common
+Version: 5110-r1
+Depends: +libc +jsonfilter +openssh-client +openssh-keygen +libopenssl +@OPENSSL_WITH_DEPRECATED +@BUSYBOX_CONFIG_KILL +@BUSYBOX_CONFIG_KILLALL +@BUSYBOX_CONFIG_PS +@BUSYBOX_CONFIG_SED +@BUSYBOX_CONFIG_TAR +@BUSYBOX_CONFIG_NTPD +@BUSYBOX_CONFIG_BUNZIP2
+Conflicts: 
+Menu-Depends: 
+Provides: @ripe-atlas-common-any atlas-probe
+Section: net
+Category: Network
+Repository: base
+Title: RIPE Atlas (common files)
+Maintainer: Tiago Gaspar <tiagogaspar8@gmail.com>, Michel Stam <mstam@ripe.net>
+Require-User: ripe-atlas=445:ripe-atlas=445
+Source: ripe-atlas-software-probe-5110.tar.gz
+License: GPL-3.0-only
+LicenseFiles: LICENSE
+URL: https://atlas.ripe.net/
+Type: ipkg
+Description:   RIPE Atlas (common files)
+
+    RIPE Atlas is the RIPE NCC's main Internet data
+  collection system. It is a global network of
+  devices, called probes and anchors, that
+  actively measure Internet connectivity. Anyone
+  can access this data via Internet traffic maps,
+  streaming data visualisations, and an API.
+  RIPE Atlas users can also perform customised
+  measurements to gain valuable data about their
+  own networks.
+@@
+
+Package: ripe-atlas-anchor
+Version: 5110-r1
+Depends: +libc +ripe-atlas-common
+Conflicts: 
+Menu-Depends: 
+Provides: @ripe-atlas-anchor-any
+Build-Variant: anchor
+Section: net
+Category: Network
+Repository: base
+Title: RIPE Atlas (Anchor)
+Maintainer: Tiago Gaspar <tiagogaspar8@gmail.com>, Michel Stam <mstam@ripe.net>
+Source: ripe-atlas-software-probe-5110.tar.gz
+License: GPL-3.0-only
+LicenseFiles: LICENSE
+URL: https://atlas.ripe.net/
+Type: ipkg
+Description:   RIPE Atlas (Anchor)
+
+    RIPE Atlas is the RIPE NCC's main Internet data
+  collection system. It is a global network of
+  devices, called probes and anchors, that
+  actively measure Internet connectivity. Anyone
+  can access this data via Internet traffic maps,
+  streaming data visualisations, and an API.
+  RIPE Atlas users can also perform customised
+  measurements to gain valuable data about their
+  own networks.
+@@
+
+Package: ripe-atlas-probe
+Version: 5110-r1
+Depends: +libc +ripe-atlas-common
+Conflicts: ripe-atlas-anchor
+Menu-Depends: 
+Provides: @ripe-atlas-probe-any atlas-sw-probe
+Build-Variant: probe
+Section: net
+Category: Network
+Repository: base
+Title: RIPE Atlas (Software Probe)
+Maintainer: Tiago Gaspar <tiagogaspar8@gmail.com>, Michel Stam <mstam@ripe.net>
+Source: ripe-atlas-software-probe-5110.tar.gz
+License: GPL-3.0-only
+LicenseFiles: LICENSE
+URL: https://atlas.ripe.net/
+Type: ipkg
+Description:   RIPE Atlas (Software Probe)
+
+    RIPE Atlas is the RIPE NCC's main Internet data
+  collection system. It is a global network of
+  devices, called probes and anchors, that
+  actively measure Internet connectivity. Anyone
+  can access this data via Internet traffic maps,
+  streaming data visualisations, and an API.
+  RIPE Atlas users can also perform customised
+  measurements to gain valuable data about their
+  own networks.
+@@
+
+

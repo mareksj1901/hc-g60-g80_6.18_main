@@ -1,0 +1,23 @@
+Source-Makefile: feeds/telephony/libs/oslec/Makefile
+
+Package: kmod-oslec
+Submenu: Voice over IP
+Version: <LINUX_VERSION>.0.3.0-r1
+Depends: @!LINUX_6_12
+Conflicts: 
+Menu-Depends: 
+Provides: @kmod-oslec-any
+Section: kernel
+Category: Kernel modules
+Title: Open Source Line Echo Canceller
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Source: 
+License: GPL-2.0-only
+URL: https://www.rowetel.com/ucasterisk/oslec.html
+Type: ipkg
+Description:  OSLEC is an open source line echo canceller, formerly available in the
+ Linux kernel as drivers/misc/echo. It implements a G.168 compliant echo
+ canceller used by DAHDI (dahdi_echocan_oslec) and mISDN.
+@@
+
+

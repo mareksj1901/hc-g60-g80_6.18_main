@@ -1,0 +1,54 @@
+Source-Makefile: package/feeds/packages/libidn/Makefile
+
+Package: idn
+Submenu: IP Addresses and Names
+Version: 1.44-r1
+Depends: +libc +libidn
+Conflicts: 
+Menu-Depends: 
+Provides: @idn-any
+Section: net
+Category: Network
+Repository: packages
+Title: GNU IDN (Internationalized Domain Name) tool
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: libidn-1.44.tar.gz
+License: GPL-2.0-or-later GPL-3.0-or-later LGPL-2.1-or-later LGPL-3.0-or-later Apache-2.0
+LicenseFiles: COPYING COPYINGv2 COPYINGv3 COPYING.LESSERv2 COPYING.LESSERv3 java/LICENSE-2.0.txt
+CPE-ID: cpe:/a:gnu:libidn
+URL: https://www.gnu.org/software/libidn/
+Type: ipkg
+Description:   GNU Libidn is a fully documented implementation of the Stringprep,
+  Punycode and IDNA specifications. Libidn's purpose is to encode and
+  decode internationalized domain names.
+
+  Command line tool using libidn
+
+@@
+
+Package: libidn
+Version: 1.44-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @libidn-any
+Section: libs
+Category: Libraries
+Repository: packages
+Title: Stringprep, Punycode and IDNA implementation
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: libidn-1.44.tar.gz
+License: GPL-2.0-or-later GPL-3.0-or-later LGPL-2.1-or-later LGPL-3.0-or-later Apache-2.0
+LicenseFiles: COPYING COPYINGv2 COPYINGv3 COPYING.LESSERv2 COPYING.LESSERv3 java/LICENSE-2.0.txt
+CPE-ID: cpe:/a:gnu:libidn
+URL: https://www.gnu.org/software/libidn/
+Type: ipkg
+Description:   GNU Libidn is a fully documented implementation of the Stringprep,
+  Punycode and IDNA specifications. Libidn's purpose is to encode and
+  decode internationalized domain names.
+
+  Library only package
+
+@@
+
+

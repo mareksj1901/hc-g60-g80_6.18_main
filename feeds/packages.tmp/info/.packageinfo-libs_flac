@@ -1,0 +1,23 @@
+Source-Makefile: feeds/packages/libs/flac/Makefile
+
+Package: libflac
+Version: 1.4.3-r2
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @libflac-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: Free Lossless Audio Codec library
+Maintainer: Ted Hess <thess@kitschensync.net>
+Source: flac-1.4.3.tar.xz
+License: BSD-3-Clause GFDL-1.3-or-later GPL-2.0-or-later
+LicenseFiles: COPYING.FDL COPYING.GPL COPYING.LGPL COPYING.Xiph README.md
+CPE-ID: cpe:/a:flac_project:flac
+URL: https://xiph.org/flac
+Type: ipkg
+Description: Free Lossless Audio Codec library
+@@
+
+

@@ -1,0 +1,44 @@
+Source-Makefile: feeds/packages/net/cifs-utils/Makefile
+
+Package: cifsmount
+Submenu: Filesystem
+Version: 7.7-r1
+Depends: +libc +kmod-fs-cifs +libtalloc
+Conflicts: 
+Menu-Depends: 
+Provides: @cifsmount-any
+Section: net
+Category: Network
+Repository: base
+Title: CIFS mount
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: cifs-utils-7.7.tar.bz2
+License: GPL-3.0-or-later
+LicenseFiles: COPYING
+CPE-ID: cpe:/a:samba:cifs-utils
+URL: https://wiki.samba.org/index.php/LinuxCIFS_utils
+Type: ipkg
+Description: CIFS mount
+@@
+
+Package: smbinfo
+Version: 7.7-r1
+Depends: +libc +kmod-fs-cifs +libtalloc +python3-light
+Conflicts: 
+Menu-Depends: 
+Provides: @smbinfo-any
+Section: net
+Category: Network
+Repository: base
+Title: SMB info
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: cifs-utils-7.7.tar.bz2
+License: GPL-3.0-or-later
+LicenseFiles: COPYING
+CPE-ID: cpe:/a:samba:cifs-utils
+URL: https://wiki.samba.org/index.php/LinuxCIFS_utils
+Type: ipkg
+Description: SMB info
+@@
+
+

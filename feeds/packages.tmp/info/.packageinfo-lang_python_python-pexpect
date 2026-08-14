@@ -1,0 +1,53 @@
+Source-Makefile: feeds/packages/lang/python/python-pexpect/Makefile
+Build-Depends: python-setuptools/host
+
+Package: python3-pexpect
+Submenu: Python
+Version: 4.9.0-r1
+Depends: +libc +python3-light +python3-ptyprocess
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-pexpect-any
+Section: lang
+Category: Languages
+Repository: base
+Title: Pexpect is a Pure Python Expect-like module
+Maintainer: Philip Prindeville <philipp@redfish-solutions.com>, Alexandru Ardelean <alex@shruggie.ro>
+Source: pexpect-4.9.0.tar.gz
+License: ISC
+LicenseFiles: LICENSE
+URL: https://github.com/pexpect/pexpect
+Type: ipkg
+Description:   Pexpect is a Pure Python Expect-like module
+
+  Pexpect makes Python a better tool for controlling other applications.
+@@
+
+Package: python3-pexpect-src
+Submenu: Python
+Version: 4.9.0-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-pexpect-src-any
+Section: lang
+Category: Languages
+Repository: base
+Title: Pexpect is a Pure Python Expect-like module (sources)
+Maintainer: Philip Prindeville <philipp@redfish-solutions.com>, Alexandru Ardelean <alex@shruggie.ro>
+Source: pexpect-4.9.0.tar.gz
+License: ISC
+LicenseFiles: LICENSE
+URL: https://github.com/pexpect/pexpect
+Type: ipkg
+Description:       Pexpect is a Pure Python Expect-like module
+
+  Pexpect makes Python a better tool for controlling other applications.
+
+    This package contains the Python source files for python3-pexpect.
+@@
+Config:
+    depends on PACKAGE_python3-pexpect
+@@
+
+

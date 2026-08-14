@@ -1,0 +1,26 @@
+Source-Makefile: package/boot/uboot-mediatek/Makefile
+Build-Depends: !(TARGET_ramips||TARGET_mediatek_mt7623):arm-trusted-firmware-tools/host
+Build-Types: host
+
+Package: u-boot-mt7981_mt7981_maxis-hcg80
+Default: y if (TARGET_mediatek_filogic_Default || TARGET_mediatek_filogic_DEVICE_mt7981_maxis-hcg80 || TARGET_DEVICE_mediatek_filogic_DEVICE_mt7981_maxis-hcg80)
+Version: 2023.07.02
+Depends: +libc @!IN_SDK +trusted-firmware-a-mt7981-spim-nand-ddr3 @TARGET_mediatek_filogic
+Conflicts: 
+Menu-Depends: 
+Provides: @u-boot-mt7981_mt7981_maxis-hcg80-any
+Build-Variant: mt7981_mt7981_maxis-hcg80
+Section: boot
+Category: Boot Loaders
+Title: U-Boot for MT7981 MAXIS HCG80
+Maintainer: 
+Source: u-boot-2023.07.02.tar.bz2
+License: GPL-2.0 GPL-2.0+
+LicenseFiles: Licenses/README
+URL: https://docs.u-boot.org/en/latest/
+Type: bin
+Hidden: 1
+Description: U-Boot for MT7981 MAXIS HCG80
+@@
+
+

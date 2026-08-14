@@ -1,0 +1,49 @@
+Source-Makefile: feeds/packages/lang/python/python-pyudev/Makefile
+Build-Depends: python-setuptools/host
+
+Package: python3-pyudev
+Submenu: Python
+Version: 0.24.4-r1
+Depends: +libc +python3-light +python3-ctypes +libudev-zero
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-pyudev-any
+Section: lang
+Category: Languages
+Repository: base
+Title: Python bindings for libudev
+Maintainer: Andreas Hirschauer <andi@linux.com>
+Source: pyudev-0.24.4.tar.gz
+License: LGPL-2.1-or-later
+LicenseFiles: COPYING
+URL: https://github.com/pyudev/pyudev
+Type: ipkg
+Description:  pyudev is a pure Python binding for libudev.
+@@
+
+Package: python3-pyudev-src
+Submenu: Python
+Version: 0.24.4-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-pyudev-src-any
+Section: lang
+Category: Languages
+Repository: base
+Title: Python bindings for libudev (sources)
+Maintainer: Andreas Hirschauer <andi@linux.com>
+Source: pyudev-0.24.4.tar.gz
+License: LGPL-2.1-or-later
+LicenseFiles: COPYING
+URL: https://github.com/pyudev/pyudev
+Type: ipkg
+Description:      pyudev is a pure Python binding for libudev.
+
+    This package contains the Python source files for python3-pyudev.
+@@
+Config:
+    depends on PACKAGE_python3-pyudev
+@@
+
+

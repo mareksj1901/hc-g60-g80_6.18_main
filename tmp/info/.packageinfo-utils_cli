@@ -1,0 +1,20 @@
+Source-Makefile: package/utils/cli/Makefile
+
+Package: cli
+Version: 14
+Depends: +libc +ucode +ucode-mod-uline +ucode-mod-ubus +ucode-mod-uloop +ucode-mod-fs +ucode-mod-rtnl
+Conflicts: 
+Menu-Depends: 
+Provides: @cli-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: OpenWrt CLI
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: 
+License: GPL-2.0
+Type: ipkg
+Description: OpenWrt CLI
+@@
+
+

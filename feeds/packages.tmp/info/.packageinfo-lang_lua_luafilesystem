@@ -1,0 +1,48 @@
+Source-Makefile: feeds/packages/lang/lua/luafilesystem/Makefile
+
+Package: luafilesystem
+Submenu: Lua
+Version: 1.9.0-r2
+Depends: +libc +liblua
+Conflicts: 
+Menu-Depends: 
+Provides: @luafilesystem-any
+Build-Variant: lua-51
+Default-Variant: lua-51
+Section: lang
+Category: Languages
+Repository: base
+Title: LuaFileSystem
+Maintainer: W. Michael Petullo <mike@flyn.org>
+Source: luafilesystem-1.9.0.tar.zst
+License: MIT
+URL: https://lunarmodules.github.io/luafilesystem/
+Type: ipkg
+Description:  This package contains the LuaFileSystem library, a set of portable
+ functions for directory creation, listing and deletion and for file
+ locking.
+@@
+
+Package: luafilesystem5.4
+Submenu: Lua
+Version: 1.9.0-r2
+Depends: +libc +liblua5.4
+Conflicts: 
+Menu-Depends: 
+Provides: @luafilesystem5.4-any
+Build-Variant: lua-54
+Section: lang
+Category: Languages
+Repository: base
+Title: LuaFileSystem (Lua 5.4)
+Maintainer: W. Michael Petullo <mike@flyn.org>
+Source: luafilesystem-1.9.0.tar.zst
+License: MIT
+URL: https://lunarmodules.github.io/luafilesystem/
+Type: ipkg
+Description:  This package contains the LuaFileSystem library, a set of portable
+ functions for directory creation, listing and deletion and for file
+ locking.
+@@
+
+

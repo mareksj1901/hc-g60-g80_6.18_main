@@ -1,0 +1,53 @@
+Source-Makefile: package/feeds/packages/python-psutil/Makefile
+Build-Depends: python-setuptools/host
+
+Package: python3-psutil
+Submenu: Python
+Version: 7.2.2-r1
+Depends: +libc +python3-light
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-psutil-any
+Section: lang
+Category: Languages
+Repository: packages
+Title: Process and system monitoring
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: psutil-7.2.2.tar.gz
+License: BSD-3-Clause
+LicenseFiles: LICENSE
+CPE-ID: cpe:/a:psutil_project:psutil
+URL: https://github.com/giampaolo/psutil
+Type: ipkg
+Description:   psutil is a cross-platform library for retrieving information
+  on running processes and system utilization.
+@@
+
+Package: python3-psutil-src
+Submenu: Python
+Version: 7.2.2-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-psutil-src-any
+Section: lang
+Category: Languages
+Repository: packages
+Title: Process and system monitoring (sources)
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: psutil-7.2.2.tar.gz
+License: BSD-3-Clause
+LicenseFiles: LICENSE
+CPE-ID: cpe:/a:psutil_project:psutil
+URL: https://github.com/giampaolo/psutil
+Type: ipkg
+Description:       psutil is a cross-platform library for retrieving information
+  on running processes and system utilization.
+
+    This package contains the Python source files for python3-psutil.
+@@
+Config:
+    depends on PACKAGE_python3-psutil
+@@
+
+

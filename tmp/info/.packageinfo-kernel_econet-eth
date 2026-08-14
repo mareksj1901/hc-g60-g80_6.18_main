@@ -1,0 +1,19 @@
+Source-Makefile: package/kernel/econet-eth/Makefile
+
+Package: kmod-econet-eth
+Submenu: Network Devices
+Version: <LINUX_VERSION>.2026.01.27~1db74f832563865680ae0b1c25c0a213bbcdf92c-r1
+Depends: @TARGET_econet
+Conflicts: 
+Menu-Depends: 
+Provides: @kmod-econet-eth-any
+Section: kernel
+Category: Kernel modules
+Title: EcoNet EN751221 Ethernet Driver
+Maintainer: 
+Source: econet-eth-2026.01.27~1db74f832563865680ae0b1c25c0a213bbcdf92c.tar.zst
+Type: ipkg
+Description:   Out-of-tree ethernet driver for EcoNet EN751221 devices.
+@@
+
+

@@ -1,0 +1,64 @@
+Source-Makefile: package/feeds/packages/meshtasticd/Makefile
+Build-Depends: python3/host python-platformio/host python-pyelftools/host !USE_GLIBC:argp-standalone
+
+Package: meshtasticd-full
+Submenu: Meshtastic
+Version: 2.7.15-r2
+Depends: +libc +bluez-libs +kmod-spi-dev +libgpiod +libi2c +libopenssl +liborcania +libulfius-gnutls +libusb-1.0 +libuv +libyaml-cpp +libyder +zlib +BUILD_NLS:libintl-full
+Conflicts: 
+Menu-Depends: 
+Provides: @meshtasticd-full-any meshtasticd
+Section: net
+Category: Network
+Repository: packages
+Title: Meshtastic daemon (with web UI support)
+Maintainer: Austin Lane <vidplace7@gmail.com>, George Sapkin <george@sapk.in>
+Source: meshtasticd-2.7.15.tar.zst
+License: GPL-3.0-only
+LicenseFiles: LICENSE
+URL: https://github.com/meshtastic/firmware
+Type: ipkg
+Description:   Meshtastic daemon with web interface support
+@@
+
+Package: meshtasticd-avahi-service
+Submenu: Meshtastic
+Version: 2.7.15-r2
+Depends: +libc +avahi-daemon +meshtasticd
+Conflicts: 
+Menu-Depends: 
+Provides: @meshtasticd-avahi-service-any
+Section: net
+Category: Network
+Repository: packages
+Title: Meshtastic daemon (avahi service)
+Maintainer: Austin Lane <vidplace7@gmail.com>, George Sapkin <george@sapk.in>
+Source: meshtasticd-2.7.15.tar.zst
+License: GPL-3.0-only
+LicenseFiles: LICENSE
+URL: https://github.com/meshtastic/firmware
+Type: ipkg
+Description:   Service definition for announcing the Meshtastic daemon via mDNS
+@@
+
+Package: meshtasticd-web
+Submenu: Meshtastic
+Version: 2.6.7-r2
+Depends: +libc +meshtasticd-full
+Conflicts: 
+Menu-Depends: 
+Provides: @meshtasticd-web-any
+Section: net
+Category: Network
+Repository: packages
+Title: Meshtastic daemon web interface
+Maintainer: Austin Lane <vidplace7@gmail.com>, George Sapkin <george@sapk.in>
+Source: meshtasticd-2.7.15.tar.zst
+License: GPL-3.0-only
+LicenseFiles: LICENSE
+URL: https://github.com/meshtastic/web
+Type: ipkg
+Description:   The official Meshtastic web interface
+@@
+
+

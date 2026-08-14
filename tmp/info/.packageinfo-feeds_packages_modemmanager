@@ -1,0 +1,1239 @@
+Source-Makefile: package/feeds/packages/modemmanager/Makefile
+Build-Depends: glib2/host libxslt/host
+
+Package: modemmanager
+Version: 1.24.0-r12
+Depends: +libc +BUILD_NLS:libintl-full +glib2 +dbus +ppp +MODEMMANAGER_WITH_MBIM:libmbim +MODEMMANAGER_WITH_QMI:libqmi +MODEMMANAGER_WITH_QRTR:libqrtr-glib
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-any
+Section: net
+Category: Network
+Repository: packages
+Title: Control utility for any kind of mobile broadband modem
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description:   ModemManager is a D-Bus-activated service which allows controlling mobile
+  broadband modems. Add kernel modules for your modems as needed.
+  Select Utilities/usb-modeswitch if needed.
+@@
+Config:
+  source "feeds/packages/net/modemmanager/Config.in"
+@@
+
+Package: modemmanager-rpcd
+Version: 1.24.0-r12
+Depends: +libc modemmanager +lua +lua-cjson
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-rpcd-any
+Section: net
+Category: Network
+Repository: packages
+Title: RPC interface for ModemManager for rpcd
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description:   ModemManager is a D-Bus-activated service which allows controlling mobile
+  broadband modems.
+
+  This package enables an rpcd interface for getting information from
+  ModemManager using e.g. ubus.
+@@
+
+Package: modemmanager-shared-fibocom
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-fibocom-any
+Section: net
+Category: Network
+Repository: packages
+Title: fibocom shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: fibocom shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-shared-foxconn
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-foxconn-any
+Section: net
+Category: Network
+Repository: packages
+Title: foxconn shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: foxconn shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-shared-icera
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-icera-any
+Section: net
+Category: Network
+Repository: packages
+Title: icera shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: icera shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-shared-mtk
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-mtk-any
+Section: net
+Category: Network
+Repository: packages
+Title: mtk shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: mtk shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-shared-novatel
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-novatel-any
+Section: net
+Category: Network
+Repository: packages
+Title: novatel shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: novatel shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-shared-option
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-option-any
+Section: net
+Category: Network
+Repository: packages
+Title: option shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: option shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-shared-sierra
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-sierra-any
+Section: net
+Category: Network
+Repository: packages
+Title: sierra shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: sierra shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-shared-telit
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-telit-any
+Section: net
+Category: Network
+Repository: packages
+Title: telit shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: telit shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-shared-xmm
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-xmm-any
+Section: net
+Category: Network
+Repository: packages
+Title: xmm shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: xmm shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-shared-quectel
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-shared-quectel-any
+Section: net
+Category: Network
+Repository: packages
+Title: quectel shared
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: quectel shared
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-altair-lte
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-altair-lte-any
+Section: net
+Category: Network
+Repository: packages
+Title: altair-lte plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: altair-lte plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-anydata
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-anydata-any
+Section: net
+Category: Network
+Repository: packages
+Title: anydata plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: anydata plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-broadmobi
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-broadmobi-any
+Section: net
+Category: Network
+Repository: packages
+Title: broadmobi plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: broadmobi plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-cellient
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-cellient-any
+Section: net
+Category: Network
+Repository: packages
+Title: cellient plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: cellient plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-cinterion
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-cinterion-any
+Section: net
+Category: Network
+Repository: packages
+Title: cinterion plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: cinterion plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-dell
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-novatel +modemmanager-shared-sierra +modemmanager-shared-telit +modemmanager-shared-xmm +MODEMMANAGER_WITH_MBIM:modemmanager-shared-foxconn
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-dell-any
+Section: net
+Category: Network
+Repository: packages
+Title: dell plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: dell plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-dlink
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-dlink-any
+Section: net
+Category: Network
+Repository: packages
+Title: dlink plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: dlink plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-fibocom
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-xmm +modemmanager-shared-fibocom
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-fibocom-any
+Section: net
+Category: Network
+Repository: packages
+Title: fibocom plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: fibocom plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-foxconn
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-foxconn @MODEMMANAGER_WITH_MBIM
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-foxconn-any
+Section: net
+Category: Network
+Repository: packages
+Title: foxconn plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: foxconn plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-generic
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-generic-any
+Section: net
+Category: Network
+Repository: packages
+Title: generic plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: generic plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-gosuncn
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-gosuncn-any
+Section: net
+Category: Network
+Repository: packages
+Title: gosuncn plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: gosuncn plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-haier
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-haier-any
+Section: net
+Category: Network
+Repository: packages
+Title: haier plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: haier plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-huawei
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-huawei-any
+Section: net
+Category: Network
+Repository: packages
+Title: huawei plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: huawei plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-intel
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-xmm
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-intel-any
+Section: net
+Category: Network
+Repository: packages
+Title: intel plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: intel plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-iridium
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-iridium-any
+Section: net
+Category: Network
+Repository: packages
+Title: iridium plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: iridium plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-linktop
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-linktop-any
+Section: net
+Category: Network
+Repository: packages
+Title: linktop plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: linktop plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-longcheer
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-longcheer-any
+Section: net
+Category: Network
+Repository: packages
+Title: longcheer plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: longcheer plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-mbm
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-mbm-any
+Section: net
+Category: Network
+Repository: packages
+Title: mbm plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: mbm plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-motorola
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-motorola-any
+Section: net
+Category: Network
+Repository: packages
+Title: motorola plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: motorola plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-mtk-legacy
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-mtk +MODEMMANAGER_WITH_MBIM:modemmanager-shared-fibocom
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-mtk-legacy-any
+Section: net
+Category: Network
+Repository: packages
+Title: mtk-legacy plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: mtk-legacy plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-mtk
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-mtk +MODEMMANAGER_WITH_MBIM:modemmanager-shared-fibocom
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-mtk-any
+Section: net
+Category: Network
+Repository: packages
+Title: mtk plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: mtk plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-netprisma
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-quectel
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-netprisma-any
+Section: net
+Category: Network
+Repository: packages
+Title: netprisma plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: netprisma plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-nokia
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-nokia-any
+Section: net
+Category: Network
+Repository: packages
+Title: nokia plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: nokia plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-nokia-icera
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-icera
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-nokia-icera-any
+Section: net
+Category: Network
+Repository: packages
+Title: nokia-icera plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: nokia-icera plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-novatel
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-novatel
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-novatel-any
+Section: net
+Category: Network
+Repository: packages
+Title: novatel plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: novatel plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-novatel-lte
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-novatel-lte-any
+Section: net
+Category: Network
+Repository: packages
+Title: novatel-lte plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: novatel-lte plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-option
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-option
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-option-any
+Section: net
+Category: Network
+Repository: packages
+Title: option plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: option plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-option-hso
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-option
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-option-hso-any
+Section: net
+Category: Network
+Repository: packages
+Title: option-hso plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: option-hso plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-pantech
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-pantech-any
+Section: net
+Category: Network
+Repository: packages
+Title: pantech plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: pantech plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-qcom-soc
+Version: 1.24.0-r12
+Depends: +libc modemmanager @MODEMMANAGER_WITH_QMI
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-qcom-soc-any
+Section: net
+Category: Network
+Repository: packages
+Title: qcom-soc plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: qcom-soc plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-quectel
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-quectel
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-quectel-any
+Section: net
+Category: Network
+Repository: packages
+Title: quectel plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: quectel plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-rolling
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-fibocom +modemmanager-shared-mtk
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-rolling-any
+Section: net
+Category: Network
+Repository: packages
+Title: rolling plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: rolling plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-samsung
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-icera
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-samsung-any
+Section: net
+Category: Network
+Repository: packages
+Title: samsung plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: samsung plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-sierra-legacy
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-icera +modemmanager-shared-sierra
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-sierra-legacy-any
+Section: net
+Category: Network
+Repository: packages
+Title: sierra-legacy plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: sierra-legacy plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-sierra
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-xmm
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-sierra-any
+Section: net
+Category: Network
+Repository: packages
+Title: sierra plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: sierra plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-simtech
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-simtech-any
+Section: net
+Category: Network
+Repository: packages
+Title: simtech plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: simtech plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-telit
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-telit
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-telit-any
+Section: net
+Category: Network
+Repository: packages
+Title: telit plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: telit plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-thuraya
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-thuraya-any
+Section: net
+Category: Network
+Repository: packages
+Title: thuraya plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: thuraya plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-tplink
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-tplink-any
+Section: net
+Category: Network
+Repository: packages
+Title: tplink plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: tplink plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-ublox
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-ublox-any
+Section: net
+Category: Network
+Repository: packages
+Title: ublox plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: ublox plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-via
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-via-any
+Section: net
+Category: Network
+Repository: packages
+Title: via plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: via plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-wavecom
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-wavecom-any
+Section: net
+Category: Network
+Repository: packages
+Title: wavecom plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: wavecom plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-x22x
+Version: 1.24.0-r12
+Depends: +libc modemmanager
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-x22x-any
+Section: net
+Category: Network
+Repository: packages
+Title: x22x plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: x22x plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+Package: modemmanager-plugin-zte
+Version: 1.24.0-r12
+Depends: +libc modemmanager +modemmanager-shared-icera
+Conflicts: 
+Menu-Depends: 
+Provides: @modemmanager-plugin-zte-any
+Section: net
+Category: Network
+Repository: packages
+Title: zte plugin
+Maintainer: Nicholas Smith <nicholas@nbembedded.com>
+Source: modemmanager-1.24.0.tar.zst
+License: GPL-2.0-or-later
+LicenseFiles: COPYING
+URL: https://www.freedesktop.org/wiki/Software/ModemManager
+Type: ipkg
+Description: zte plugin
+@@
+Config:
+    depends on !MODEMMANAGER_WITH_BUILTIN_PLUGINS
+@@
+
+

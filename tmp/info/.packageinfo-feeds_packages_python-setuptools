@@ -1,0 +1,62 @@
+Source-Makefile: package/feeds/packages/python-setuptools/Makefile
+Build-Depends/host: python3/host python-wheel/host python-packaging/host
+Build-Types: host
+
+Package: python3-setuptools
+Submenu: Python
+Version: 84.0.0-r1
+Depends: +libc +python3
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-setuptools-any
+Section: lang
+Category: Languages
+Repository: packages
+Title: Fully-featured library to package Python projects
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: setuptools-84.0.0.tar.gz
+License: MIT
+LicenseFiles: LICENSE
+CPE-ID: cpe:/a:python:setuptools
+URL: https://github.com/pypa/setuptools
+Type: ipkg
+Description: Setuptools is a fully-featured, actively-maintained, and stable library
+designed to facilitate packaging Python projects.
+
+It helps developers to easily share reusable code (in the form of a
+library) and programs (e.g., CLI/GUI tools implemented in Python), that
+can be installed with pip and uploaded to PyPI.
+@@
+
+Package: python3-setuptools-src
+Submenu: Python
+Version: 84.0.0-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-setuptools-src-any
+Section: lang
+Category: Languages
+Repository: packages
+Title: Fully-featured library to package Python projects (sources)
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: setuptools-84.0.0.tar.gz
+License: MIT
+LicenseFiles: LICENSE
+CPE-ID: cpe:/a:python:setuptools
+URL: https://github.com/pypa/setuptools
+Type: ipkg
+Description:     Setuptools is a fully-featured, actively-maintained, and stable library
+designed to facilitate packaging Python projects.
+
+It helps developers to easily share reusable code (in the form of a
+library) and programs (e.g., CLI/GUI tools implemented in Python), that
+can be installed with pip and uploaded to PyPI.
+
+    This package contains the Python source files for python3-setuptools.
+@@
+Config:
+    depends on PACKAGE_python3-setuptools
+@@
+
+

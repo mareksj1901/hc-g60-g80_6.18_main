@@ -1,0 +1,34 @@
+Source-Makefile: package/utils/firmware-utils/Makefile
+Build-Depends: openssl zlib
+
+Package: oseama
+Version: 2025.11.11~c42a3bc53da869d02c8ae4d62b3b08a95ff5833f-r1
+Depends: +libc @TARGET_bcm53xx
+Conflicts: 
+Menu-Depends: 
+Provides: @oseama-any
+Section: utils
+Category: Base system
+Title: Firmware utility oseama
+Maintainer: 
+Source: firmware-utils-2025.11.11~c42a3bc53da869d02c8ae4d62b3b08a95ff5833f.tar.zst
+Type: ipkg
+Description: Firmware utility oseama
+@@
+
+Package: otrx
+Version: 2025.11.11~c42a3bc53da869d02c8ae4d62b3b08a95ff5833f-r1
+Depends: +libc @(TARGET_bcm47xx||TARGET_bcm53xx)
+Conflicts: 
+Menu-Depends: 
+Provides: @otrx-any
+Section: utils
+Category: Base system
+Title: Firmware utility otrx
+Maintainer: 
+Source: firmware-utils-2025.11.11~c42a3bc53da869d02c8ae4d62b3b08a95ff5833f.tar.zst
+Type: ipkg
+Description: Firmware utility otrx
+@@
+
+

@@ -1,0 +1,82 @@
+Source-Makefile: package/outside/luci-app-5gmodem/luci-app-5gmodem/Makefile
+Build-Depends: lua/host luci-base/host LUCI_CSSTIDY:csstidy/host LUCI_SRCDIET:luasrcdiet/host 
+
+Package: luci-app-5gmodem
+Submenu: 3. Applications
+Version: 2.4.4-r1
+Depends: +libc +sms-tool +comgt +kmod-usb-serial +kmod-usb-serial-option +kmod-usb-serial-qualcomm +qmi-utils +modemmanager +luci-proto-mbim +luci-proto-qmi +luci-proto-modemmanager +kmod-usb-net-rndis +kmod-usb-net-cdc-ether +kmod-usb-net-cdc-mbim +kmod-usb-net-qmi-wwan +usb-modeswitch +kmod-usb-acm +curl +coreutils-stty +mbim-utils
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-app-5gmodem-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: LuCI support for 5G modems (info, SMS, USSD, AT)
+Maintainer: OpenWrt LuCI community
+Source: 
+URL: https://github.com/openwrt/luci
+Type: ipkg
+Description:    LuCI interface for modems: connection info, diagnostics, SMS, USSD codes and AT commands. Optional eSIM (eUICC) profile management when the lpac package is installed.
+@@
+
+Package: luci-i18n-5gmodem-zh-cn
+Default: LUCI_LANG_zh_Hans||(ALL&&m)
+Version: x
+Depends: +libc luci-app-5gmodem
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-5gmodem-zh-cn-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: luci-app-5gmodem - zh-cn translation
+Maintainer: 
+Source: 
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-5gmodem - 简体中文 (Simplified Chinese)
+@@
+
+Package: luci-i18n-5gmodem-zh-tw
+Default: LUCI_LANG_zh_Hant||(ALL&&m)
+Version: x
+Depends: +libc luci-app-5gmodem
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-5gmodem-zh-tw-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: luci-app-5gmodem - zh-tw translation
+Maintainer: 
+Source: 
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-5gmodem - 正體中文 (Traditional Chinese)
+@@
+
+Package: luci-app-5gmodem-lite
+Submenu: 3. Applications
+Version: 2.4.4-r1
+Depends: +libc +sms-tool +coreutils-stty
+Conflicts: luci-app-5gmodem
+Menu-Depends: 
+Provides: @luci-app-5gmodem-lite-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: LuCI support for 5G modems (info, SMS, USSD, AT) (lite)
+Maintainer: 
+Source: 
+URL: https://github.com/openwrt/luci
+Type: ipkg
+Description:   LuCI interface for modems: connection info, diagnostics, SMS, USSD codes and AT commands. Optional eSIM (eUICC) profile management when the lpac package is installed.
+
+  Lite build for low-flash devices: requires only sms-tool. Metrics, SMS, USSD,
+  band control and the AT console work; the QMI/MBIM interface protocols and the
+  phone number read through mmcli are not available. Do not install it over a
+  router that runs a QMI or MBIM modem - the package manager would drop those
+  packages as orphans.
+@@
+
+

@@ -1,0 +1,21 @@
+Source-Makefile: package/network/services/bridger/Makefile
+Build-Depends: bpf-headers
+
+Package: bridger
+Version: 2026.03.23~de7e00a5a673fdda38d3326b624c45facc6245d2
+Depends: +libc +libbpf +libubox +libubus +libudebug +libnl-tiny +kmod-sched-core +kmod-sched-flower +kmod-sched-bpf +kmod-sched-act-vlan @HAS_BPF_TOOLCHAIN +@NEED_BPF_TOOLCHAIN
+Conflicts: 
+Menu-Depends: 
+Provides: @bridger-any
+Section: utils
+Category: Base system
+Repository: base
+Title: Bridge forwarding accelerator
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: bridger-2026.03.23~de7e00a5a673fdda38d3326b624c45facc6245d2.tar.zst
+License: GPL-2.0
+Type: ipkg
+Description: Bridge forwarding accelerator
+@@
+
+

@@ -1,0 +1,61 @@
+Source-Makefile: package/libs/ustream-ssl/Makefile
+
+Package: libustream-mbedtls
+Version: 2026.03.01~99f1c0db5a729f615bc5114b3b52fd8ac8083f34-r1
+Depends: +libc +libubox +PACKAGE_libustream-mbedtls:libmbedtls
+Conflicts: libustream-openssl libustream-wolfssl
+Menu-Depends: 
+Provides: @libustream-mbedtls-any
+Build-Variant: mbedtls
+Default-Variant: mbedtls
+Section: libs
+Category: Libraries
+Repository: base
+Title: ustream SSL Library (mbedtls)
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: ustream-ssl-2026.03.01~99f1c0db5a729f615bc5114b3b52fd8ac8083f34.tar.zst
+License: ISC
+ABI-Version: 20201210
+Type: ipkg
+Description: ustream SSL Library (mbedtls)
+@@
+
+Package: libustream-wolfssl
+Version: 2026.03.01~99f1c0db5a729f615bc5114b3b52fd8ac8083f34-r1
+Depends: +libc +libubox +PACKAGE_libustream-wolfssl:libwolfssl
+Conflicts: libustream-openssl
+Menu-Depends: 
+Provides: @libustream-wolfssl-any
+Build-Variant: wolfssl
+Section: libs
+Category: Libraries
+Repository: base
+Title: ustream SSL Library (wolfssl)
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: ustream-ssl-2026.03.01~99f1c0db5a729f615bc5114b3b52fd8ac8083f34.tar.zst
+License: ISC
+ABI-Version: 20201210
+Type: ipkg
+Description: ustream SSL Library (wolfssl)
+@@
+
+Package: libustream-openssl
+Version: 2026.03.01~99f1c0db5a729f615bc5114b3b52fd8ac8083f34-r1
+Depends: +libc +libubox +PACKAGE_libustream-openssl:libopenssl
+Conflicts: 
+Menu-Depends: 
+Provides: @libustream-openssl-any
+Build-Variant: openssl
+Section: libs
+Category: Libraries
+Repository: base
+Title: ustream SSL Library (openssl)
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: ustream-ssl-2026.03.01~99f1c0db5a729f615bc5114b3b52fd8ac8083f34.tar.zst
+License: ISC
+ABI-Version: 20201210
+Type: ipkg
+Description: ustream SSL Library (openssl)
+@@
+
+

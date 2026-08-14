@@ -1,0 +1,52 @@
+Source-Makefile: feeds/packages/lang/python/python-marshmallow/Makefile
+Build-Depends/host: python3/host python-build/host python-installer/host python-wheel/host python-flit-core/host python-packaging/host
+Build-Types: host
+
+Package: python3-marshmallow
+Submenu: Python
+Version: 4.3.1-r1
+Depends: +libc +python3-decimal +python3-light +python3-packaging +python3-urllib +python3-uuid
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-marshmallow-any
+Section: lang
+Category: Languages
+Repository: base
+Title: Marshmallow
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: marshmallow-4.3.1.tar.gz
+License: MIT
+LicenseFiles: LICENSE
+URL: https://github.com/marshmallow-code/marshmallow
+Type: ipkg
+Description:   A lightweight library for converting complex datatypes to and from native
+  Python datatypes.
+@@
+
+Package: python3-marshmallow-src
+Submenu: Python
+Version: 4.3.1-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-marshmallow-src-any
+Section: lang
+Category: Languages
+Repository: base
+Title: Marshmallow (sources)
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: marshmallow-4.3.1.tar.gz
+License: MIT
+LicenseFiles: LICENSE
+URL: https://github.com/marshmallow-code/marshmallow
+Type: ipkg
+Description:       A lightweight library for converting complex datatypes to and from native
+  Python datatypes.
+
+    This package contains the Python source files for python3-marshmallow.
+@@
+Config:
+    depends on PACKAGE_python3-marshmallow
+@@
+
+

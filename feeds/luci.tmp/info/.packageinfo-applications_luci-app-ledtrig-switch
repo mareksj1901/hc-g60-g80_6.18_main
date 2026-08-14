@@ -1,0 +1,42 @@
+Source-Makefile: feeds/luci/applications/luci-app-ledtrig-switch/Makefile
+Build-Depends: lua/host luci-base/host LUCI_CSSTIDY:csstidy/host LUCI_SRCDIET:luasrcdiet/host 
+
+Package: luci-app-ledtrig-switch
+Submenu: 3. Applications
+Version: x
+Depends: +libc +luci-base
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-app-ledtrig-switch-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: LuCI Support for ledtrigger switch
+Maintainer: OpenWrt LuCI community
+Source: 
+License: Apache-2.0
+URL: https://github.com/openwrt/luci
+Type: ipkg
+Description: LuCI Support for ledtrigger switch
+@@
+
+Package: luci-i18n-ledtrig-switch-es
+Default: LUCI_LANG_es||(ALL&&m)
+Version: x
+Depends: +libc luci-app-ledtrig-switch
+Conflicts: 
+Menu-Depends: 
+Provides: @luci-i18n-ledtrig-switch-es-any
+Section: luci
+Category: LuCI
+Repository: base
+Title: luci-app-ledtrig-switch - es translation
+Maintainer: Jo-Philipp Wich <jo@mein.io>
+Source: 
+License: Apache-2.0
+Type: ipkg
+Hidden: 1
+Description:     Translation for luci-app-ledtrig-switch - Español (Spanish)
+@@
+
+

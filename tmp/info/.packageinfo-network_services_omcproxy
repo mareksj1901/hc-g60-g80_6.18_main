@@ -1,0 +1,20 @@
+Source-Makefile: package/network/services/omcproxy/Makefile
+
+Package: omcproxy
+Version: 2026.03.07~3abb601ab77f5e914a3203e5d0c8ae7fb1579bae-r1
+Depends: +libc +libubox +libubus
+Conflicts: 
+Menu-Depends: 
+Provides: @omcproxy-any
+Section: net
+Category: Network
+Repository: base
+Title: IGMPv3 and MLDv2 Multicast Proxy
+Maintainer: Steven Barth <cyrus@openwrt.org>
+Source: omcproxy-2026.03.07~3abb601ab77f5e914a3203e5d0c8ae7fb1579bae.tar.zst
+License: Apache-2.0
+Type: ipkg
+Description: IGMPv3 and MLDv2 Multicast Proxy
+@@
+
+

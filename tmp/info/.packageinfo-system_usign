@@ -1,0 +1,21 @@
+Source-Makefile: package/system/usign/Makefile
+Build-Types: host
+
+Package: usign
+Version: 2025.10.03~c4c72b1b07945ee192361dc751291a7c98d6adcd-r1
+Depends: +libc +libubox
+Conflicts: 
+Menu-Depends: 
+Provides: @usign-any
+Section: base
+Category: Base system
+Repository: base
+Title: OpenWrt signature verification utility
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Source: usign-2025.10.03~c4c72b1b07945ee192361dc751291a7c98d6adcd.tar.zst
+License: ISC
+Type: ipkg
+Description: OpenWrt signature verification utility
+@@
+
+

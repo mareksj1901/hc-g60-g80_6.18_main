@@ -1,0 +1,1088 @@
+Source-Makefile: package/utils/util-linux/Makefile
+
+Package: libuuid
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @libuuid-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: DCE compatible Universally Unique Identifier library
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-3-Clause
+LicenseFiles: Documentation/licenses/COPYING.BSD-3-Clause
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABI-Version: 1
+Type: ipkg
+Description:  The UUID library is used to generate unique identifiers for objects
+ that may be accessible beyond the local system. This library
+ generates UUIDs compatible with those created by the Open Software
+ Foundation (OSF) Distributed Computing Environment (DCE) utility.
+@@
+
+Package: libblkid
+Version: 2.42.2-r1
+Depends: +libc +libuuid
+Conflicts: 
+Menu-Depends: 
+Provides: @libblkid-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: block device id library
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: LGPL-2.1-or-later
+LicenseFiles: Documentation/licenses/COPYING.LGPL-2.1-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABI-Version: 1
+Type: ipkg
+Description:  The libblkid library is used to identify block devices (disks) as to their
+ content (e.g. filesystem type, partitions) as well as extracting additional
+ information such as filesystem labels/volume names, partitions, unique
+ identifiers/serial numbers...
+@@
+
+Package: libfdisk
+Version: 2.42.2-r1
+Depends: +libc +libuuid +libblkid
+Conflicts: 
+Menu-Depends: 
+Provides: @libfdisk-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: partition manipulating library
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: LGPL-2.1-or-later
+LicenseFiles: Documentation/licenses/COPYING.LGPL-2.1-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABI-Version: 1
+Type: ipkg
+Description:   The libfdisk library is used for manipulating with partition tables.
+@@
+
+Package: libmount
+Version: 2.42.2-r1
+Depends: +libc +libblkid
+Conflicts: 
+Menu-Depends: 
+Provides: @libmount-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: mount library
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: LGPL-2.1-or-later
+LicenseFiles: Documentation/licenses/COPYING.LGPL-2.1-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABI-Version: 1
+Type: ipkg
+Description:  The libmount library is used to parse /etc/fstab, /etc/mtab and
+ /proc/self/mountinfo files, manage the mtab file, evaluate mount options...
+@@
+
+Package: libsmartcols
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @libsmartcols-any
+Section: libs
+Category: Libraries
+Repository: base
+Title: table or tree library
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: LGPL-2.1-or-later
+LicenseFiles: Documentation/licenses/COPYING.LGPL-2.1-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+ABI-Version: 1
+Type: ipkg
+Description:  The smartcols library is used to print tables and trees in a pretty way.
+@@
+
+Package: agetty
+Submenu: Terminal
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @agetty-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: alternative Linux getty
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: Public-Domain
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  agetty opens a tty port, prompts for a login name and invokes the
+ /bin/login command
+@@
+
+Package: blkdiscard
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc libblkid
+Conflicts: 
+Menu-Depends: 
+Provides: @blkdiscard-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: discard sectors on a device
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  The blkdiscard is used to discard device sectors. This is useful for
+ solid-state drivers (SSDs) and thinly-provisioned storage. Unlike fstrim,
+ this command is used directly on the block device.
+@@
+
+Package: blkid
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libuuid
+Conflicts: 
+Menu-Depends: 
+Provides: @blkid-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: locate and print block device attributes
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: LGPL-2.1-or-later
+LicenseFiles: Documentation/licenses/COPYING.LGPL-2.1-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  The blkid program is the command-line interface to working with the libblkid
+ library.
+@@
+
+Package: blockdev
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @blockdev-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: call block device ioctls from the command line
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  The blockdev program is the command-line interface to call block device ioctls.
+@@
+
+Package: cal
+Version: 2.42.2-r1
+Depends: +libc +libncurses
+Conflicts: 
+Menu-Depends: 
+Provides: @cal-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: display a calendar
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4-Clause-UC
+LicenseFiles: Documentation/licenses/COPYING.BSD-4-Clause-UC
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  cal displays a simple calendar
+@@
+
+Package: cfdisk
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libncurses +libsmartcols +libfdisk +libmount
+Conflicts: 
+Menu-Depends: 
+Provides: @cfdisk-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: display or manipulate disk partition table
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  cfdisk is a curses-based program for partitioning any hard disk drive
+@@
+
+Package: colrm
+Version: 2.42.2-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @colrm-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: colrm removes selected columns from a file
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4-Clause-UC
+LicenseFiles: Documentation/licenses/COPYING.BSD-4-Clause-UC
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  colrm removes selected columns from a file. Input is taken from
+ standard input. Output is sent to standard output.
+@@
+
+Package: column
+Version: 2.42.2-r1
+Depends: +libc +libsmartcols +libncursesw
+Conflicts: 
+Menu-Depends: 
+Provides: @column-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: column formats input into multiple columns
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: LGPL-2.1-or-later
+LicenseFiles: Documentation/licenses/COPYING.LGPL-2.1-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:   The column utility formats its input into multiple columns.  Input
+  can be from a file or standard input and empty lines are ignored.
+@@
+
+Package: dmesg
+Version: 2.42.2-r1
+Depends: +libc +libncursesw
+Conflicts: 
+Menu-Depends: 
+Provides: @dmesg-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: print or control the kernel ring buffer
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  dmesg  is used to examine or control the kernel ring buffer
+@@
+
+Package: eject
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libmount +libuuid
+Conflicts: 
+Menu-Depends: 
+Provides: @eject-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: eject removable media
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:   eject allows removable media (typically a CD-ROM, floppy disk, tape, or JAZ
+  or ZIP disk) to be ejected under software control.
+@@
+
+Package: fdisk
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libsmartcols +libfdisk +libncursesw
+Conflicts: 
+Menu-Depends: 
+Provides: @fdisk-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: manipulate disk partition table
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-1.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-1.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  a menu-driven program for creation and manipulation of partition tables
+@@
+
+Package: findfs
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +libblkid
+Conflicts: 
+Menu-Depends: 
+Provides: @findfs-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: find a filesystem by label or UUID
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-1.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-1.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  findfs will search the disks in the system looking for a filesystem which has
+ a label matching label or a UUID equal to uuid
+@@
+
+Package: flock
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @flock-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: manage locks from shell scripts
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: MIT
+LicenseFiles: Documentation/licenses/COPYING.MIT
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:   manages flock locks from within shell scripts or the command line
+@@
+
+Package: fstrim
+Submenu: Filesystem
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libuuid +libsmartcols +libmount
+Conflicts: 
+Menu-Depends: 
+Provides: @fstrim-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: discard unused blocks on a mounted filesystem
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:   fstrim is used on a mounted filesystem to discard (or "trim") blocks
+  which are not in use by the filesystem.  This is useful for solid-
+  state drives (SSDs) and thinly-provisioned storage.
+@@
+
+Package: getopt
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @getopt-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: parse command options (enhanced)
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  getopt is used to break up (parse) options in command lines for easy parsing
+ by shell procedures, and to check for legal options
+@@
+
+Package: hwclock
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @hwclock-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: query or set the hardware clock
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-3.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-3.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  hwclock is a tool for accessing the Hardware Clock
+@@
+
+Package: ipcs
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @ipcs-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: show information on IPC facilities
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:   ipcs shows information on the inter-process communication facilities for
+  which the calling process has read access. By default it shows information
+  about all three resources: shared memory segments, message queues, and
+  semaphore arrays.
+@@
+
+Package: last
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @last-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: display history of user logins and logout sessions
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4-Clause-UC
+LicenseFiles: Documentation/licenses/COPYING.BSD-4-Clause-UC
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  last utility displays a history of user login and logout sessions, system reboots,
+ and other events recorded in /var/log/wtmp (or a specified file)
+@@
+
+Package: logger
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @logger-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: a shell command interface to the syslog system log module
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4-Clause-UC
+LicenseFiles: Documentation/licenses/COPYING.BSD-4-Clause-UC
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  logger makes entries in the system log, it provides a shell command interface
+ to the syslog system log module
+@@
+
+Package: look
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @look-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: display lines beginning with a given string
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4-Clause-UC
+LicenseFiles: Documentation/licenses/COPYING.BSD-4-Clause-UC
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  look utility displays any lines in file which contain string
+@@
+
+Package: losetup
+Version: 2.42.2-r1
+Depends: +libc +libsmartcols
+Conflicts: 
+Menu-Depends: 
+Provides: @losetup-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: set up and control loop devices
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  losetup is used to associate loop devices with regular files or block devices,
+ to detach loop devices and to query the status of a loop device
+@@
+
+Package: lsblk
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libmount +libsmartcols +libncurses
+Conflicts: 
+Menu-Depends: 
+Provides: @lsblk-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: list block devices
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  lsblk lists information about all or the specified block devices
+@@
+
+Package: lscpu
+Version: 2.42.2-r1
+Depends: +libc +libsmartcols
+Conflicts: 
+Menu-Depends: 
+Provides: @lscpu-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: display information about the CPU architecture
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  lscpu displays information about the CPU architecture
+@@
+
+Package: lslocks
+Version: 2.42.2-r1
+Depends: +libc +libmount +libsmartcols
+Conflicts: 
+Menu-Depends: 
+Provides: @lslocks-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: list local system locks
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  lslocks lists information about all the currently held file locks in a Linux system
+@@
+
+Package: lsns
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libmount +libsmartcols
+Conflicts: 
+Menu-Depends: 
+Provides: @lsns-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: list system namespaces
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  lsns lists information about all namespaces and their processes
+@@
+
+Package: more
+Version: 2.42.2-r1
+Depends: +libc +libncurses
+Conflicts: 
+Menu-Depends: 
+Provides: @more-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: filter for paging through text one screenful at a time
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4.3TAHOE
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  more is a filter for paging through text one screenful at a time
+@@
+
+Package: mcookie
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @mcookie-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: generate magic cookies for xauth
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: Public-Domain
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  mcookie generates a 128-bit random hexadecimal number for use with the X
+ authority system
+@@
+
+Package: mount-utils
+Version: 2.42.2-r1
+Depends: +libc +librt +libmount +libsmartcols
+Conflicts: 
+Menu-Depends: 
+Provides: @mount-utils-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: related (u)mount utilities
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  contains: mount, umount, findmnt
+@@
+
+Package: namei
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @namei-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: follow a pathname until a terminal point is found
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  namei uses its arguments as pathnames to any type of Unix file (symlinks,
+ files, directories, and so forth)
+@@
+
+Package: nsenter
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @nsenter-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: enter a namespace
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-only
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-only
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:   run program with namespaces of other processes
+@@
+
+Package: prlimit
+Version: 2.42.2-r1
+Depends: +libc +libsmartcols
+Conflicts: 
+Menu-Depends: 
+Provides: @prlimit-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: get and set process resource limits
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:   Given a process id and one or more resources, prlimit tries to retrieve
+  and/or modify the limits.
+@@
+
+Package: rename
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @rename-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: rename files
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  rename will rename the specified files by replacing the first occurrence of
+ expression in their name by replacement
+@@
+
+Package: rev
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @rev-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: Reverse lines characterwise
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4-Clause-UC
+LicenseFiles: Documentation/licenses/COPYING.BSD-4-Clause-UC
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  rev utility copies the specified files to the standard output, reversing the
+ order of characters in every line. If no files are specified, the standard
+ input is read.
+@@
+
+Package: partx-utils
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libsmartcols
+Conflicts: 
+Menu-Depends: 
+Provides: @partx-utils-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: inform kernel about the presence and numbering of on-disk partitions
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  contains partx, addpart, delpart
+@@
+
+Package: script-utils
+Submenu: Terminal
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @script-utils-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: make and replay typescript of terminal session
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4-Clause-UC
+LicenseFiles: Documentation/licenses/COPYING.BSD-4-Clause-UC
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  contains: script, scriptreplay
+@@
+
+Package: setterm
+Submenu: Terminal
+Version: 2.42.2-r1
+Depends: +libc +libncurses
+Conflicts: 
+Menu-Depends: 
+Provides: @setterm-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: set terminal attributes
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  setterm writes to standard output a character string that will invoke the
+ specified terminal capabilities
+@@
+
+Package: sfdisk
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libfdisk +libsmartcols +libncursesw
+Conflicts: 
+Menu-Depends: 
+Provides: @sfdisk-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: partition table manipulator for Linux
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-1.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-1.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  list the size of a partition, list the partitions on a device, check the
+ partitions on a device and repartition a device
+@@
+
+Package: swap-utils
+Submenu: Filesystem
+Version: 2.42.2-r1
+Depends: +libc +librt +libblkid
+Conflicts: 
+Menu-Depends: 
+Provides: @swap-utils-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: swap space management utilities
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  contains: mkswap, swaplabel
+@@
+
+Package: taskset
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @taskset-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: set or retrieve a process's CPU affinity
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-only
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-only
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  contains: taskset
+@@
+
+Package: unshare
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @unshare-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: unshare userspace tool
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:   run programs with some namespaces unshared from parent
+@@
+
+Package: uuidd
+Version: 2.42.2-r1
+Depends: +libc +libuuid
+Conflicts: 
+Menu-Depends: 
+Provides: @uuidd-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: UUID generation daemon
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-1.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-1.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  The uuidd daemon is used by the UUID library to generate universally unique
+ identifiers (UUIDs), especially time-based UUIDs, in a secure and
+ guaranteed-unique fashion, even in the face of large numbers of threads
+ running on different CPUs trying to grab UUIDs.
+@@
+
+Package: uuidgen
+Version: 2.42.2-r1
+Depends: +libc +libuuid
+Conflicts: 
+Menu-Depends: 
+Provides: @uuidgen-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: create a new UUID value
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-1.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-1.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  The uuidgen program creates (and prints) a new universally unique identifier
+ (UUID) using the libuuid library. The new UUID can reasonably be considered
+ unique among all UUIDs created on the local system, and among UUIDs created on
+ other systems in the past and in the future.
+@@
+
+Package: wall
+Submenu: Terminal
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @wall-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: send a message to everybody's terminal
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4-Clause-UC
+LicenseFiles: Documentation/licenses/COPYING.BSD-4-Clause-UC
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  wall sends a message to everybody logged in with their mesg permission
+ set to yes
+@@
+
+Package: wdctl
+Version: 2.42.2-r1
+Depends: +libc +libsmartcols
+Conflicts: 
+Menu-Depends: 
+Provides: @wdctl-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: show hardware watchdog status
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  Show hardware watchdog status. The default device is /dev/watchdog. If more
+ than one device is specified then the output is separated by one blank line.
+ If the device is already used or user has no permissions to read from the
+ device, then wdctl reads data from sysfs. In this case information about
+ supported features (flags) might be missing. Note that the number of supported
+ watchdog features is hardware specific.
+@@
+
+Package: whereis
+Version: 2.42.2-r1
+Depends: +libc +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @whereis-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: locate the binary, source, and manual page files for a command
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: BSD-4-Clause-UC
+LicenseFiles: Documentation/licenses/COPYING.BSD-4-Clause-UC
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  whereis locates source/binary and manuals sections for specified files
+@@
+
+Package: wipefs
+Submenu: Disc
+Version: 2.42.2-r1
+Depends: +libc +libblkid +libsmartcols
+Conflicts: 
+Menu-Depends: 
+Provides: @wipefs-any
+Section: utils
+Category: Utilities
+Repository: base
+Title: wipe a signature from a device
+Maintainer: 
+Source: util-linux-2.42.2.tar.xz
+License: GPL-2.0-or-later
+LicenseFiles: Documentation/licenses/COPYING.GPL-2.0-or-later
+CPE-ID: cpe:/a:kernel:util-linux
+URL: https://www.kernel.org/pub/linux/utils/util-linux/
+Type: ipkg
+Description:  wipefs can erase filesystem, raid or partition table signatures (magic
+ strings) from the specified device to make the signature invisible for
+ libblkid.
+@@
+
+

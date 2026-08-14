@@ -1,0 +1,23 @@
+Source-Makefile: package/feeds/packages/lua-openssl/Makefile
+
+Package: lua-openssl
+Submenu: Lua
+Version: 0.11.1-r3
+Depends: +libc +liblua +libopenssl +librt
+Conflicts: 
+Menu-Depends: 
+Provides: @lua-openssl-any
+Section: lang
+Category: Languages
+Repository: packages
+Title: Lua openSSL binding
+Maintainer: Amnon Paz <pazamnon@gmail.com>
+Source: lua-openssl-0.11.1.tar.zst
+License: MIT
+LicenseFiles: LICENSE
+URL: https://github.com/zhaozg/lua-openssl
+Type: ipkg
+Description:     A free, MIT-licensed OpenSSL binding for Lua.
+@@
+
+

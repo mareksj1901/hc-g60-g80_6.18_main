@@ -1,0 +1,21 @@
+Source-Makefile: package/feeds/packages/usteer/Makefile
+Build-Depends: libpcap
+
+Package: usteer
+Version: 2026.05.19~7532e1252fb937fe34b6da05e86fd34babd91ef5-r1
+Depends: +libc +libubox +libubus +libblobmsg-json +libnl-tiny
+Conflicts: 
+Menu-Depends: 
+Provides: @usteer-any
+Section: net
+Category: Network
+Repository: packages
+Title: OpenWrt AP roaming assist daemon
+Maintainer: David Bauer <mail@david-bauer.net>
+Source: usteer-2026.05.19~7532e1252fb937fe34b6da05e86fd34babd91ef5.tar.zst
+License: GPL-2.0-only
+Type: ipkg
+Description: OpenWrt AP roaming assist daemon
+@@
+
+

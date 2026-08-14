@@ -1,0 +1,53 @@
+Source-Makefile: package/feeds/packages/python-starlette/Makefile
+Build-Depends: python-hatchling/host
+Build-Depends/host: python-anyio/host python-hatchling/host
+Build-Types: host
+
+Package: python3-starlette
+Submenu: Python
+Version: 1.6.0-r1
+Depends: +libc +python3-asyncio +python3-anyio +python3-light +python3-urllib +python3-uuid
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-starlette-any
+Section: lang
+Category: Languages
+Repository: packages
+Title: Starlette
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: starlette-1.6.0.tar.gz
+License: BSD-3-Clause
+LicenseFiles: LICENSE.md
+URL: https://github.com/agronholm/starlette
+Type: ipkg
+Description:   Starlette is a lightweight ASGI framework/toolkit, which is ideal for
+  building async web services in Python.
+@@
+
+Package: python3-starlette-src
+Submenu: Python
+Version: 1.6.0-r1
+Depends: +libc 
+Conflicts: 
+Menu-Depends: 
+Provides: @python3-starlette-src-any
+Section: lang
+Category: Languages
+Repository: packages
+Title: Starlette (sources)
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Source: starlette-1.6.0.tar.gz
+License: BSD-3-Clause
+LicenseFiles: LICENSE.md
+URL: https://github.com/agronholm/starlette
+Type: ipkg
+Description:       Starlette is a lightweight ASGI framework/toolkit, which is ideal for
+  building async web services in Python.
+
+    This package contains the Python source files for python3-starlette.
+@@
+Config:
+    depends on PACKAGE_python3-starlette
+@@
+
+

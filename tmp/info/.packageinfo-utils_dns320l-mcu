@@ -1,0 +1,20 @@
+Source-Makefile: package/utils/dns320l-mcu/Makefile
+
+Package: dns320l-mcu
+Version: 2025.05.03~11fcf3bbc98cc1efc64479ffbea8fb86d91c57c2-r2
+Depends: +libc @TARGET_kirkwood
+Conflicts: 
+Menu-Depends: 
+Provides: @dns320l-mcu-any
+Section: utils
+Category: Utilities
+Title: Utility to control the MCU on DNS-320L
+Maintainer: Zoltan HERPAI <wigyori@uid0.hu>
+Source: dns320l-mcu-2025.05.03~11fcf3bbc98cc1efc64479ffbea8fb86d91c57c2.tar.zst
+License: GPL-3.0+
+URL: https://github.com/wigyori/dns320l-mcu
+Type: ipkg
+Description: Utility to control the MCU on DNS-320L
+@@
+
+
