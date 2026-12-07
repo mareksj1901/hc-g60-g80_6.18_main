@@ -159,6 +159,8 @@ platform_do_upgrade() {
 	gatonetworks,gdsp|\
 	globitel,bt-r320|\
 	h3c,magic-nx30-pro|\
+	huastlink,hc-g60-ubootmod|\
+	huastlink,hc-g80-ubootmod|\
 	imou,hx21|\
 	jcg,q30-pro|\
 	jdcloud,re-cp-03|\
