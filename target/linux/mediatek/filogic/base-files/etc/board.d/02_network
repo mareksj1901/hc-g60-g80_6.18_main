@@ -96,7 +96,7 @@ mediatek_setup_interfaces()
 	huastlink,hc-g60-ubootmod|\
 	huastlink,hc-g80|\
 	huastlink,hc-g80-ubootmod)
-		ucidef_set_interfaces_lan_wan "lan1 lan2 lan3 lan4" eth1
+		ucidef_set_interfaces_lan_wan "lan1 lan2 lan3 lan4" "eth1 wwan"
 		;;
 	asiarf,ap7986-003|\
 	asus,tuf-ax4200q|\

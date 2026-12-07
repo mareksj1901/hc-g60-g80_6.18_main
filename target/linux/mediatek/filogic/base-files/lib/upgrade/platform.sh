@@ -377,6 +377,8 @@ platform_check_image() {
 	gatonetworks,gdsp|\
 	globitel,bt-r320|\
 	h3c,magic-nx30-pro|\
+	huastlink,hc-g60-ubootmod|\
+	huastlink,hc-g80-ubootmod|\
 	jcg,q30-pro|\
 	jdcloud,re-cp-03|\
 	konka,komi-a31|\
