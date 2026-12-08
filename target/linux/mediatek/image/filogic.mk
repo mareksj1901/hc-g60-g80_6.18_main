@@ -49,10 +49,6 @@ define Device/huastlink_hc-ubootmod
   IMAGES := sysupgrade.itb
   KERNEL_INITRAMFS_SUFFIX := -recovery.itb
   KERNEL := kernel-bin | gzip
-  KERNEL_INITRAMFS := kernel-bin | lzma | \
-	fit lzma $$$$(KDIR)/image-$$$$(firstword $$$$(DEVICE_DTS)).dtb with-initrd | pad-to 64k
-  IMAGE/sysupgrade.itb := append-kernel | \
-	fit gzip $$$$(KDIR)/image-$$$$(firstword $$$$(DEVICE_DTS)).dtb external-static-with-rootfs | append-metadata
   ARTIFACTS := preloader.bin bl31-uboot.fip
   ARTIFACT/preloader.bin := mt7981-bl2 spim-nand-ddr3
 endef
@@ -69,6 +65,10 @@ define Device/huastlink_hc-g60-ubootmod
   $(call Device/huastlink_hc-ubootmod)
   DEVICE_MODEL := HC-G60 (OpenWrt U-Boot layout)
   DEVICE_DTS := mt7981b-huastlink-hc-g60-ubootmod
+  KERNEL_INITRAMFS := kernel-bin | lzma | \
+	fit lzma $$(KDIR)/image-$$(firstword $$(DEVICE_DTS)).dtb with-initrd | pad-to 64k
+  IMAGE/sysupgrade.itb := append-kernel | \
+	fit gzip $$(KDIR)/image-$$(firstword $$(DEVICE_DTS)).dtb external-static-with-rootfs | append-metadata
   ARTIFACT/bl31-uboot.fip := mt7981-bl31-uboot huastlink_hc-g60
 endef
 TARGET_DEVICES += huastlink_hc-g60-ubootmod
@@ -85,6 +85,10 @@ define Device/huastlink_hc-g80-ubootmod
   $(call Device/huastlink_hc-ubootmod)
   DEVICE_MODEL := HC-G80 (OpenWrt U-Boot layout)
   DEVICE_DTS := mt7981b-huastlink-hc-g80-ubootmod
+  KERNEL_INITRAMFS := kernel-bin | lzma | \
+	fit lzma $$(KDIR)/image-$$(firstword $$(DEVICE_DTS)).dtb with-initrd | pad-to 64k
+  IMAGE/sysupgrade.itb := append-kernel | \
+	fit gzip $$(KDIR)/image-$$(firstword $$(DEVICE_DTS)).dtb external-static-with-rootfs | append-metadata
   ARTIFACT/bl31-uboot.fip := mt7981-bl31-uboot huastlink_hc-g80
   SUPPORTED_DEVICES += mt7981,maxis,hcg80
 endef
